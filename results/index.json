@@ -1,0 +1,192 @@
+[
+  {
+    "artifact": "reports/phase7-validation.json",
+    "source_run": "phase7_validation/summary.json",
+    "original_sha256": "a0c8e9097bf78ff46e44a7a537e1b6a473d2bdb8952532ef8bbf34149d5262e5"
+  },
+  {
+    "artifact": "reports/legacy-ppo-continuation.json",
+    "source_run": "analysis_500k_confirm_final/summary.json",
+    "original_sha256": "ad70845df21c0e25d0f64f3b8df9fe748ad007f54de21af4d65f5603f207426e"
+  },
+  {
+    "artifact": "reports/legacy-joker-identity.json",
+    "source_run": "analysis_b319_fresh/summary.json",
+    "original_sha256": "e7863a2e767611646dd315e74889be676158968e938a4fc38b0d8aa4be31e9b6"
+  },
+  {
+    "artifact": "reports/public-demo-feasibility.json",
+    "source_run": "b41_public_demo_feasibility/summary.json",
+    "original_sha256": "6c7893f2ead3ed8e57b6bf0af96045bcbdb7c67e83fc7a089bed0166ddc8ef9c"
+  },
+  {
+    "artifact": "reports/clean-ppo-vs-identity-2m.json",
+    "source_run": "clean_pair_2m/evaluations/confirmation_002000000/summary.json",
+    "original_sha256": "e20c4e919f35ebeefa35f99b075d5ff22f4cd7d45011872a5b772fce8dd4ed94"
+  },
+  {
+    "artifact": "reports/clean-ppo-vs-identity-3m.json",
+    "source_run": "clean_identity_1m/final_001000000.json",
+    "original_sha256": "9aa2f4ea03938d5834d5101cff28141645765147a9483ad2c5009b90aa5e0589"
+  },
+  {
+    "artifact": "reports/horizon-probe.json",
+    "source_run": "b43_public_horizon/probe_results.json",
+    "original_sha256": "c965565000aa73f4cb60ffcfea06c5194ec4e7ac7217ce35d014156386a39b36"
+  },
+  {
+    "artifact": "reports/horizon-confirmation.json",
+    "source_run": "b432_confirmation/report.json",
+    "original_sha256": "d1364fdf54e36ab61230760fde0d5222f510072f9a41603a14550dddd634b4df"
+  },
+  {
+    "artifact": "reports/horizon-auxiliary-ppo.json",
+    "source_run": "b433_pilot/final_000102400.json",
+    "original_sha256": "b25cac7efce99fb8ad929c386fa65572547be338c9af4a9605f12eef24db0247"
+  },
+  {
+    "artifact": "reports/two-policy-capacity-control.json",
+    "source_run": "b44_pilot/evaluations/final_000102400.json",
+    "original_sha256": "c0fb63bac579b59fab47e94ae0c437ca0720aac0097582a00773c23e42da755c"
+  },
+  {
+    "artifact": "reports/shop-credit-1m.json",
+    "source_run": "b44_shop_credit_1m/final_001000000.json",
+    "original_sha256": "7fe9f6d2046607470cecd788b0980be4d0294c0f9f9368fe7e343efe9ebdad3a"
+  },
+  {
+    "artifact": "reports/shop-replacement-exploration.json",
+    "source_run": "shop_replacement_500k_retry/final_000500000.json",
+    "original_sha256": "1fa28ba928f71acbd717f4849e8bc6409138e04419b0e75cbbdc92034dc75a36"
+  },
+  {
+    "artifact": "reports/compound-shop-policy.json",
+    "source_run": "shop_swap_100k/final_000102400.json",
+    "original_sha256": "02beefacf77c6a524d2f6a4785253045e314e7cd0e3735cc5be0a7cfcf7e909e"
+  },
+  {
+    "artifact": "reports/shop-swap-audit.json",
+    "source_run": "analysis_shop_swap_replay_audit/audit.json",
+    "original_sha256": "fb40b38d48de3f6c2e4b7a68b6319a20357f62e02da310c428a29cbd78fd926c"
+  },
+  {
+    "artifact": "reports/shop-swap-confirmation.json",
+    "source_run": "analysis_shop_swap_horizons/confirmation.json",
+    "original_sha256": "ef64a3cba70731392160373137333e929f9262f3c38aa138adab3d018c59dc4e"
+  },
+  {
+    "artifact": "reports/shop-public-sampling-audit.json",
+    "source_run": "verify_shop_future_sampling_v2/verification.json",
+    "original_sha256": "be9da654feefde84bf9ead95dee6af9e730e8add15011eb501c3cad7aa1641cb"
+  },
+  {
+    "artifact": "reports/shop-critic-offline.json",
+    "source_run": "shop_swap_critic_v1/report.json",
+    "original_sha256": "37dd16df58432a0f7f69684c7d49719baccd39b2da9a157f972141f6ed3be7a0"
+  },
+  {
+    "artifact": "reports/shop-critic-full-game.json",
+    "source_run": "shop_swap_critic_ab_v1_12288/report.json",
+    "original_sha256": "71f9da67d80c3b731ac48a4e079fa69978ecc504c8ae7a3b896a6897cf8ddc9c"
+  },
+  {
+    "artifact": "reports/shop-credit-continuation.json",
+    "source_run": "shop_credit_continuation_ab_12288/report.json",
+    "original_sha256": "60dd55ca178600ca9238da6b1cb43aac08b4400f9e634984dc598cee2228dc97"
+  },
+  {
+    "artifact": "reports/late-game-replay-audit.json",
+    "source_run": "analysis_shop_critic_ante8/report.json",
+    "original_sha256": "3115fce254e6c5cd3fa9c0f9ca072e1b665bb3c3eb1d2087720dc06f917d6e5f"
+  },
+  {
+    "artifact": "reports/violet-vessel-shop.json",
+    "source_run": "analysis_violet_vessel_shop/report.json",
+    "original_sha256": "b9adabe040c9c3e24c0a0c968b9b274b18a242dfe1ec97600020e3d319f4c15e"
+  },
+  {
+    "artifact": "reports/late-shop-upgrades.json",
+    "source_run": "analysis_ante67_shop_upgrades/report.json",
+    "original_sha256": "1d0139e302b064d14451f974656be43347e34a38021a2161aa8c6ac070209b9c"
+  },
+  {
+    "artifact": "reports/ante7-critic-v1.json",
+    "source_run": "ante7_upgrade_critic_v1/report.json",
+    "original_sha256": "7cdf4012f7c8511e5fb8fac7a23e36905c1488cfb0d760bc4a995cc659f3ac96"
+  },
+  {
+    "artifact": "reports/ante7-critic-v2.json",
+    "source_run": "ante7_delta_critic_v2/report.json",
+    "original_sha256": "c4f6bb10508f099a0da0d2d7db0b7817690cc7dd10ca18c3a44f891a03d5c7ed"
+  },
+  {
+    "artifact": "reports/ante4-boss-shop.json",
+    "source_run": "analysis_ante4_boss_shop/report.json",
+    "original_sha256": "3fd622b1982994f9eb007bad65dfb4c28b433bb9416c5b5e980f0fb7cf18ebbc"
+  },
+  {
+    "artifact": "reports/ante5-entry-shop.json",
+    "source_run": "analysis_ante5_entry_shop/report.json",
+    "original_sha256": "17c094ff365d89f38d973fa8510c5908763f42b261a2e08f80fa948a144efb0d"
+  },
+  {
+    "artifact": "reports/ante5-swap-critic.json",
+    "source_run": "ante5_entry_swap_delta_v1/report.json",
+    "original_sha256": "17ee06d92b1760efdbf2f64b71b18991dd2cb77dd141fcbdf3a6178ec6cf0ee6"
+  },
+  {
+    "artifact": "reports/ante5-swap-labels.json",
+    "source_run": "ante5_swap_label_confirmation_v1/report.json",
+    "original_sha256": "44f58ba14aaab8c6f8c6c519a120566989787b668451aa2f38c154b8a72f3038"
+  },
+  {
+    "artifact": "reports/ante5-swap-diversity.json",
+    "source_run": "ante5_swap_diversity_v1/report.json",
+    "original_sha256": "da381156fbd64dd2e598629790259c7f9b294e6ed0fed81d483e9d4aa9d7d086"
+  },
+  {
+    "artifact": "reports/ante3-vs-ante4-build.json",
+    "source_run": "analysis_ante34_build_shops/report.json",
+    "original_sha256": "26f7385820e40b260b7c1e8ff47e0c670a1e46e804326e47040b2596ac6710c8"
+  },
+  {
+    "artifact": "reports/ante3-build-confirmation.json",
+    "source_run": "analysis_ante3_build_confirmation/report.json",
+    "original_sha256": "c37eb159a061710d7e55ee834ee388946d132243001ab9035476b1c2173dc0db"
+  },
+  {
+    "artifact": "reports/blind-lookahead-v2.json",
+    "source_run": "blind_lookahead_public_v2/report.json",
+    "original_sha256": "128452d59d0b50e0966cef8aa4b7284575317785eed3cae55f9a927f426ca422"
+  },
+  {
+    "artifact": "reports/blind-lookahead-v3.json",
+    "source_run": "blind_lookahead_public_v3/report.json",
+    "original_sha256": "25e17646a88fe12b975507884fb880554f2be1a827e86763ba836ffea31513d0"
+  },
+  {
+    "artifact": "reports/boss-lookahead-pilot.json",
+    "source_run": "blind_lookahead_boss_pilot_v1/report.json",
+    "original_sha256": "b1be949f62fd782dc65a778babdfed5044e6b7a271a8f04946185e250a7ae1d4"
+  },
+  {
+    "artifact": "reports/boss-lookahead-full-game.json",
+    "source_run": "blind_lookahead_boss_full_ab_v1/report.json",
+    "original_sha256": "fb26b8cb30f79e2e56cf9b55b3d5460321a8192223a5a3d1b0b2562eb84ebdc1"
+  },
+  {
+    "artifact": "reports/ante6-replay-audit.json",
+    "source_run": "blind_lookahead_ante6_replay_v1/report.json",
+    "original_sha256": "a86b2d33cc261a3e866a9ab34d5aae655242afcb57a5d95627f6e615829831b9"
+  },
+  {
+    "artifact": "reports/ante6-lookahead-pilot.json",
+    "source_run": "ante6_lookahead_pilot_v1/report.json",
+    "original_sha256": "969f300be1be880a5cb53c1115a9c5ea1aa8e902bd739dbb4b9290f7f7462a19"
+  },
+  {
+    "artifact": "reports/legacy-oracle-diagnostic.json",
+    "source_run": "b400_teacher_pilot/summary.json",
+    "original_sha256": "730d585751ced3789308d90697b679dc05d2dc4749e7346f5681c6ce3444835b"
+  }
+]

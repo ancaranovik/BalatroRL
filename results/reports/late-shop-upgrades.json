@@ -1,0 +1,312 @@
+{
+  "protocol_sha256": "6d3ea9621bf0d37bc70f2f4ff350e996e4a1af9dff9c6d8356555ee6520823c6",
+  "smoke": false,
+  "summary": {
+    "all": {
+      "games": 768,
+      "shops": 61,
+      "shops_with_an_upgrade": 58,
+      "selected_action_types": {
+        "standard": 43,
+        "swap": 10,
+        "OpenBooster": 8
+      },
+      "confirmation": {
+        "reached_ante8": {
+          "standard_rate": 0.09972677595628415,
+          "selected_rate": 0.13183060109289615,
+          "delta": 0.03210382513661202,
+          "ci95": [
+            0.012295081967213113,
+            0.055327868852459015
+          ],
+          "shops_improved": 13,
+          "shops_harmed": 2
+        },
+        "won": {
+          "standard_rate": 0.015027322404371582,
+          "selected_rate": 0.030054644808743168,
+          "delta": 0.015027322404371584,
+          "ci95": [
+            0.0020491803278688526,
+            0.03210382513661202
+          ],
+          "shops_improved": 5,
+          "shops_harmed": 0
+        },
+        "three_blinds": {
+          "standard_rate": 0.27937158469945356,
+          "selected_rate": 0.3121584699453552,
+          "delta": 0.03278688524590164,
+          "ci95": [
+            0.006147540983606557,
+            0.060792349726775954
+          ],
+          "shops_improved": 11,
+          "shops_harmed": 3
+        },
+        "truncated": {
+          "standard_rate": 0.0,
+          "selected_rate": 0.0,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "shops_improved": 0,
+          "shops_harmed": 0
+        }
+      },
+      "natural": {
+        "reached_ante8": {
+          "standard_rate": 0.13114754098360656,
+          "selected_rate": 0.14754098360655737,
+          "delta": 0.01639344262295082,
+          "ci95": [
+            -0.03278688524590164,
+            0.08196721311475409
+          ],
+          "shops_improved": 2,
+          "shops_harmed": 1
+        },
+        "won": {
+          "standard_rate": 0.01639344262295082,
+          "selected_rate": 0.0,
+          "delta": -0.01639344262295082,
+          "ci95": [
+            -0.04918032786885246,
+            0.0
+          ],
+          "shops_improved": 0,
+          "shops_harmed": 1
+        },
+        "three_blinds": {
+          "standard_rate": 0.36065573770491804,
+          "selected_rate": 0.36065573770491804,
+          "delta": 0.0,
+          "ci95": [
+            -0.04918032786885246,
+            0.04918032786885246
+          ],
+          "shops_improved": 1,
+          "shops_harmed": 1
+        },
+        "truncated": {
+          "standard_rate": 0.0,
+          "selected_rate": 0.0,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "shops_improved": 0,
+          "shops_harmed": 0
+        }
+      }
+    },
+    "6": {
+      "games": 256,
+      "shops": 42,
+      "shops_with_an_upgrade": 39,
+      "selected_action_types": {
+        "standard": 35,
+        "swap": 5,
+        "OpenBooster": 2
+      },
+      "confirmation": {
+        "reached_ante8": {
+          "standard_rate": 0.016865079365079364,
+          "selected_rate": 0.028769841269841268,
+          "delta": 0.011904761904761904,
+          "ci95": [
+            0.0,
+            0.026785714285714284
+          ],
+          "shops_improved": 5,
+          "shops_harmed": 1
+        },
+        "won": {
+          "standard_rate": 0.002976190476190476,
+          "selected_rate": 0.002976190476190476,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "shops_improved": 0,
+          "shops_harmed": 0
+        },
+        "three_blinds": {
+          "standard_rate": 0.27678571428571425,
+          "selected_rate": 0.2867063492063492,
+          "delta": 0.00992063492063492,
+          "ci95": [
+            -0.016865079365079368,
+            0.036706349206349215
+          ],
+          "shops_improved": 3,
+          "shops_harmed": 2
+        },
+        "truncated": {
+          "standard_rate": 0.0,
+          "selected_rate": 0.0,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "shops_improved": 0,
+          "shops_harmed": 0
+        }
+      },
+      "natural": {
+        "reached_ante8": {
+          "standard_rate": 0.023809523809523808,
+          "selected_rate": 0.023809523809523808,
+          "delta": 0.0,
+          "ci95": [
+            -0.07142857142857142,
+            0.07142857142857142
+          ],
+          "shops_improved": 1,
+          "shops_harmed": 1
+        },
+        "won": {
+          "standard_rate": 0.023809523809523808,
+          "selected_rate": 0.0,
+          "delta": -0.023809523809523808,
+          "ci95": [
+            -0.07142857142857142,
+            0.0
+          ],
+          "shops_improved": 0,
+          "shops_harmed": 1
+        },
+        "three_blinds": {
+          "standard_rate": 0.35714285714285715,
+          "selected_rate": 0.3333333333333333,
+          "delta": -0.023809523809523808,
+          "ci95": [
+            -0.07142857142857142,
+            0.0
+          ],
+          "shops_improved": 0,
+          "shops_harmed": 1
+        },
+        "truncated": {
+          "standard_rate": 0.0,
+          "selected_rate": 0.0,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "shops_improved": 0,
+          "shops_harmed": 0
+        }
+      }
+    },
+    "7": {
+      "games": 512,
+      "shops": 19,
+      "shops_with_an_upgrade": 19,
+      "selected_action_types": {
+        "OpenBooster": 6,
+        "standard": 8,
+        "swap": 5
+      },
+      "confirmation": {
+        "reached_ante8": {
+          "standard_rate": 0.28289473684210525,
+          "selected_rate": 0.3596491228070176,
+          "delta": 0.07675438596491228,
+          "ci95": [
+            0.021929824561403518,
+            0.14254385964912278
+          ],
+          "shops_improved": 8,
+          "shops_harmed": 1
+        },
+        "won": {
+          "standard_rate": 0.041666666666666664,
+          "selected_rate": 0.08991228070175439,
+          "delta": 0.048245614035087724,
+          "ci95": [
+            0.008771929824561403,
+            0.0986842105263158
+          ],
+          "shops_improved": 5,
+          "shops_harmed": 0
+        },
+        "three_blinds": {
+          "standard_rate": 0.28508771929824556,
+          "selected_rate": 0.368421052631579,
+          "delta": 0.08333333333333334,
+          "ci95": [
+            0.028508771929824567,
+            0.14912280701754385
+          ],
+          "shops_improved": 8,
+          "shops_harmed": 1
+        },
+        "truncated": {
+          "standard_rate": 0.0,
+          "selected_rate": 0.0,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "shops_improved": 0,
+          "shops_harmed": 0
+        }
+      },
+      "natural": {
+        "reached_ante8": {
+          "standard_rate": 0.3684210526315789,
+          "selected_rate": 0.42105263157894735,
+          "delta": 0.05263157894736842,
+          "ci95": [
+            0.0,
+            0.15789473684210525
+          ],
+          "shops_improved": 1,
+          "shops_harmed": 0
+        },
+        "won": {
+          "standard_rate": 0.0,
+          "selected_rate": 0.0,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "shops_improved": 0,
+          "shops_harmed": 0
+        },
+        "three_blinds": {
+          "standard_rate": 0.3684210526315789,
+          "selected_rate": 0.42105263157894735,
+          "delta": 0.05263157894736842,
+          "ci95": [
+            0.0,
+            0.15789473684210525
+          ],
+          "shops_improved": 1,
+          "shops_harmed": 0
+        },
+        "truncated": {
+          "standard_rate": 0.0,
+          "selected_rate": 0.0,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "shops_improved": 0,
+          "shops_harmed": 0
+        }
+      }
+    }
+  }
+}

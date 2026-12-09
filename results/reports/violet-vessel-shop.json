@@ -1,0 +1,21 @@
+{
+  "protocol_sha256": "edca05681e88da4c3d29c356c202c2b1185dfb4baeb167e60c8f1df46c636fd2",
+  "smoke": false,
+  "summary": {
+    "nominated_arm_runs": 30,
+    "shop_roots": 30,
+    "independent_original_seeds": 22,
+    "roots_with_at_least_one_upgrade": 23,
+    "selected_action_types": {
+      "keep": 30
+    },
+    "changed_roots_by_confirmation_sign": {},
+    "hold_win_rate": 0.0009469696969696969,
+    "selected_win_rate": 0.0009469696969696969,
+    "win_rate_delta": 0.0,
+    "ci95_paired_by_original_seed": [
+      0.0,
+      0.0
+    ]
+  }
+}

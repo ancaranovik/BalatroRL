@@ -1,0 +1,133 @@
+{
+  "protocol_sha256": "e1bcbfed3bd32cc87db4b39605f97bab926fd6d9033a17c361b42e11e1321161",
+  "smoke": false,
+  "games": 384,
+  "shops": 184,
+  "sampled_worlds": 4416,
+  "shops_with_an_upgrade": 176,
+  "duplicates_removed": 141,
+  "summary": {
+    "selected_action_types": {
+      "standard": 101,
+      "swap": 45,
+      "OpenBooster": 32,
+      "RedeemVoucher": 5,
+      "BuyCard": 1
+    },
+    "confirmation": {
+      "reached_ante6": {
+        "denominator": 2944,
+        "counts": {
+          "standard": 890,
+          "selected": 1051
+        },
+        "rates": {
+          "standard": 0.3023097826086957,
+          "selected": 0.3569972826086957
+        },
+        "delta": 0.0546875,
+        "ci95": [
+          0.03294836956521739,
+          0.07778532608695653
+        ],
+        "shops_improved": 47,
+        "shops_harmed": 18,
+        "rescued_pairs": 228,
+        "harmed_pairs": 67
+      },
+      "truncated": {
+        "denominator": 2944,
+        "counts": {
+          "standard": 0,
+          "selected": 0
+        },
+        "rates": {
+          "standard": 0.0,
+          "selected": 0.0
+        },
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "shops_improved": 0,
+        "shops_harmed": 0
+      }
+    },
+    "natural": {
+      "reached_ante6": {
+        "denominator": 184,
+        "counts": {
+          "standard": 62,
+          "selected": 69
+        },
+        "rates": {
+          "standard": 0.33695652173913043,
+          "selected": 0.375
+        },
+        "delta": 0.03804347826086957,
+        "ci95": [
+          -0.005434782608695652,
+          0.08695652173913043
+        ],
+        "shops_improved": 13,
+        "shops_harmed": 6,
+        "rescued_pairs": 13,
+        "harmed_pairs": 6
+      },
+      "truncated": {
+        "denominator": 184,
+        "counts": {
+          "standard": 0,
+          "selected": 0
+        },
+        "rates": {
+          "standard": 0.0,
+          "selected": 0.0
+        },
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "shops_improved": 0,
+        "shops_harmed": 0
+      }
+    },
+    "standard_natural_diagnosis": {
+      "reached_ante6": {
+        "shops": 62,
+        "first_hand_count": 62,
+        "median_first_hand_target_fraction": 0.6536363636363636,
+        "first_played_blind_slots": {
+          "Small": 62
+        },
+        "median_entry_cash": 10.0
+      },
+      "did_not_reach_ante6": {
+        "shops": 122,
+        "first_hand_count": 121,
+        "median_first_hand_target_fraction": 0.5228181818181818,
+        "first_played_blind_slots": {
+          "Small": 121
+        },
+        "median_entry_cash": 8.5
+      },
+      "failures": {
+        "by_blind": {
+          "Small": 17,
+          "Big": 30,
+          "Boss": 73
+        },
+        "last_hand_previews_matched": 114,
+        "last_hand_could_not_clear": 114,
+        "last_hand_could_clear": 0,
+        "preview_status": {
+          "matched": 114,
+          "hidden_card": 6
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 6877.572204300028
+}

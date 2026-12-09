@@ -1,0 +1,516 @@
+{
+  "protocol_sha256": "41d626aa1efc6e41f74796f3505a77af8f89c100efeaf7f40e1ff4d251a015e7",
+  "smoke": false,
+  "summary": {
+    "arms": {
+      "baseline": {
+        "episodes": 12288,
+        "wins": 24,
+        "win_rate": 0.001953125,
+        "win_rate_ci95_wilson": [
+          0.0013128841313849978,
+          0.0029046775397644255
+        ],
+        "mean_ante": 4.182454427083333,
+        "max_ante": 9,
+        "mean_blinds": 11.296468098958334,
+        "blinds_sem": 0.045378225165221886,
+        "mean_bosses": 3.2662760416666665,
+        "first_blind_clear_rate": 0.9717610677083334,
+        "truncated_rate": 0.0,
+        "mean_episode_return": 9.36553777404467,
+        "mean_steps": 164.44978841145834,
+        "total_steps": 2020759,
+        "ante_distribution": {
+          "1": 1195,
+          "2": 837,
+          "3": 1195,
+          "4": 3094,
+          "5": 3909,
+          "6": 1535,
+          "7": 399,
+          "8": 100,
+          "9": 24
+        },
+        "repeated_reorders": 7846,
+        "repeated_reorder_rate": 0.003882699520328748,
+        "one_hand_clears": 71468,
+        "one_hand_clear_rate": 0.5148583325528957,
+        "mean_hands_used_on_clear": 1.8349914632125697,
+        "mean_hands_left_on_clear": 2.2175548047344953,
+        "action_counts": {
+          "SelectBlind": 151075,
+          "Discard": 580402,
+          "PlayHand": 303288,
+          "CashOut": 138787,
+          "BuyCard": 100685,
+          "NextRound": 138787,
+          "UseConsumable": 39782,
+          "SellConsumable": 22006,
+          "SwapJokersLeft": 160906,
+          "SwapJokersRight": 82853,
+          "BuyAndUse": 33085,
+          "OpenBooster": 103031,
+          "SwapHandRight": 24512,
+          "PickPackCard": 89008,
+          "SellJoker": 18730,
+          "RedeemVoucher": 16682,
+          "RerollBoss": 475,
+          "SkipPack": 16662,
+          "Reroll": 3
+        },
+        "action_fractions": {
+          "SelectBlind": 0.07476151287709222,
+          "Discard": 0.28721980206447184,
+          "PlayHand": 0.15008618048960812,
+          "CashOut": 0.06868062940706933,
+          "BuyCard": 0.049825337905212846,
+          "NextRound": 0.06868062940706933,
+          "UseConsumable": 0.019686662288773672,
+          "SellConsumable": 0.010889967581487947,
+          "SwapJokersLeft": 0.07962651657124872,
+          "SwapJokersRight": 0.04100093083836321,
+          "BuyAndUse": 0.01637256100306865,
+          "OpenBooster": 0.050986287825515064,
+          "SwapHandRight": 0.01213009567197276,
+          "PickPackCard": 0.04404681607257471,
+          "SellJoker": 0.00926879454699942,
+          "RedeemVoucher": 0.00825531396866227,
+          "RerollBoss": 0.0002350601927295635,
+          "SkipPack": 0.008245416697389447,
+          "Reroll": 1.4845906909235588e-06
+        },
+        "by_ante": {
+          "1": {
+            "reached": 12288,
+            "cleared": 11093,
+            "reach_rate": 1.0,
+            "conditional_clear_rate": 0.9027506510416666
+          },
+          "2": {
+            "reached": 11093,
+            "cleared": 10259,
+            "reach_rate": 0.9027506510416666,
+            "conditional_clear_rate": 0.9248174524474894
+          },
+          "3": {
+            "reached": 10259,
+            "cleared": 9085,
+            "reach_rate": 0.8348795572916666,
+            "conditional_clear_rate": 0.885563895116483
+          },
+          "4": {
+            "reached": 9085,
+            "cleared": 5995,
+            "reach_rate": 0.7393391927083334,
+            "conditional_clear_rate": 0.6598789212988443
+          },
+          "5": {
+            "reached": 5995,
+            "cleared": 2087,
+            "reach_rate": 0.4878743489583333,
+            "conditional_clear_rate": 0.34812343619683067
+          },
+          "6": {
+            "reached": 2087,
+            "cleared": 530,
+            "reach_rate": 0.16984049479166666,
+            "conditional_clear_rate": 0.2539530426449449
+          },
+          "7": {
+            "reached": 530,
+            "cleared": 127,
+            "reach_rate": 0.043131510416666664,
+            "conditional_clear_rate": 0.23962264150943396
+          },
+          "8": {
+            "reached": 127,
+            "cleared": 24,
+            "reach_rate": 0.010335286458333334,
+            "conditional_clear_rate": 0.1889763779527559
+          }
+        },
+        "games_with_repeat": 3415,
+        "games_with_repeat_rate": 0.2779134114583333,
+        "purchase_counts": {
+          "BuyCard": 100685,
+          "BuyAndUse": 33085,
+          "OpenBooster": 103031,
+          "RedeemVoucher": 16682
+        },
+        "purchases_per_game": 20.628499348958332,
+        "phase_samples": {
+          "blind_select": 262736,
+          "selecting_hand": 897653,
+          "round_eval": 140205,
+          "shop": 589139,
+          "pack_opening": 131026
+        },
+        "eligible_shops_by_ante": {
+          "3": 20399,
+          "2": 8236,
+          "4": 18409,
+          "5": 10739
+        },
+        "critic_swaps_by_ante": {
+          "3": 7110,
+          "4": 6910,
+          "2": 1799,
+          "5": 2911
+        },
+        "critic_swaps": 18730,
+        "games_with_critic_swap": 8483
+      },
+      "continued": {
+        "episodes": 12288,
+        "wins": 16,
+        "win_rate": 0.0013020833333333333,
+        "win_rate_ci95_wilson": [
+          0.0008016609857559717,
+          0.0021142242954210974
+        ],
+        "mean_ante": 4.10986328125,
+        "max_ante": 9,
+        "mean_blinds": 10.998453776041666,
+        "blinds_sem": 0.04355462979700952,
+        "mean_bosses": 3.1713053385416665,
+        "first_blind_clear_rate": 0.9632161458333334,
+        "truncated_rate": 0.0,
+        "mean_episode_return": 8.86945833318993,
+        "mean_steps": 282.8321940104167,
+        "total_steps": 3475442,
+        "ante_distribution": {
+          "1": 1251,
+          "2": 785,
+          "3": 1225,
+          "4": 3288,
+          "5": 4020,
+          "6": 1365,
+          "7": 284,
+          "8": 54,
+          "9": 16
+        },
+        "repeated_reorders": 846353,
+        "repeated_reorder_rate": 0.24352384531233726,
+        "one_hand_clears": 71176,
+        "one_hand_clear_rate": 0.526648365877661,
+        "mean_hands_used_on_clear": 1.810461046696609,
+        "mean_hands_left_on_clear": 2.2239602216812555,
+        "action_counts": {
+          "SelectBlind": 147421,
+          "Discard": 573994,
+          "PlayHand": 293098,
+          "CashOut": 135133,
+          "BuyCard": 91464,
+          "NextRound": 135133,
+          "BuyAndUse": 34118,
+          "SellConsumable": 24080,
+          "SwapJokersLeft": 1353814,
+          "SwapJokersRight": 393644,
+          "OpenBooster": 113164,
+          "SkipPack": 15361,
+          "PickPackCard": 99903,
+          "SellJoker": 13798,
+          "UseConsumable": 34644,
+          "RedeemVoucher": 11978,
+          "SortHandRank": 1004,
+          "Reroll": 2016,
+          "RerollBoss": 141,
+          "SortHandSuit": 1509,
+          "SwapHandRight": 25
+        },
+        "action_fractions": {
+          "SelectBlind": 0.042417914037984235,
+          "Discard": 0.16515712246097045,
+          "PlayHand": 0.08433402139929252,
+          "CashOut": 0.038882248646359224,
+          "BuyCard": 0.026317228139615047,
+          "NextRound": 0.038882248646359224,
+          "BuyAndUse": 0.009816880845659343,
+          "SellConsumable": 0.006928615122910985,
+          "SwapJokersLeft": 0.38953721569803207,
+          "SwapJokersRight": 0.1132644423356799,
+          "OpenBooster": 0.03256103827944762,
+          "SkipPack": 0.004419869472717427,
+          "PickPackCard": 0.028745408497681733,
+          "SellJoker": 0.003970142502737781,
+          "UseConsumable": 0.009968228501583395,
+          "RedeemVoucher": 0.0034464681039131136,
+          "SortHandRank": 0.0002888841189120693,
+          "Reroll": 0.0005800701033134778,
+          "RerollBoss": 4.057037924960336e-05,
+          "SortHandSuit": 0.00043418937792660616,
+          "SwapHandRight": 7.193329654184993e-06
+        },
+        "by_ante": {
+          "1": {
+            "reached": 12288,
+            "cleared": 11037,
+            "reach_rate": 1.0,
+            "conditional_clear_rate": 0.898193359375
+          },
+          "2": {
+            "reached": 11037,
+            "cleared": 10256,
+            "reach_rate": 0.898193359375,
+            "conditional_clear_rate": 0.9292380175772402
+          },
+          "3": {
+            "reached": 10256,
+            "cleared": 9043,
+            "reach_rate": 0.8346354166666666,
+            "conditional_clear_rate": 0.8817277691107644
+          },
+          "4": {
+            "reached": 9043,
+            "cleared": 5770,
+            "reach_rate": 0.7359212239583334,
+            "conditional_clear_rate": 0.6380625898485016
+          },
+          "5": {
+            "reached": 5770,
+            "cleared": 1736,
+            "reach_rate": 0.4695638020833333,
+            "conditional_clear_rate": 0.30086655112651645
+          },
+          "6": {
+            "reached": 1736,
+            "cleared": 354,
+            "reach_rate": 0.14127604166666666,
+            "conditional_clear_rate": 0.20391705069124424
+          },
+          "7": {
+            "reached": 354,
+            "cleared": 70,
+            "reach_rate": 0.02880859375,
+            "conditional_clear_rate": 0.1977401129943503
+          },
+          "8": {
+            "reached": 70,
+            "cleared": 16,
+            "reach_rate": 0.005696614583333333,
+            "conditional_clear_rate": 0.22857142857142856
+          }
+        },
+        "games_with_repeat": 11446,
+        "games_with_repeat_rate": 0.9314778645833334,
+        "purchase_counts": {
+          "BuyCard": 91464,
+          "BuyAndUse": 34118,
+          "OpenBooster": 113164,
+          "RedeemVoucher": 11978
+        },
+        "purchases_per_game": 20.403971354166668,
+        "phase_samples": {
+          "blind_select": 1294724,
+          "selecting_hand": 1287443,
+          "round_eval": 136042,
+          "shop": 640851,
+          "pack_opening": 116382
+        },
+        "eligible_shops_by_ante": {
+          "3": 16346,
+          "2": 6947,
+          "4": 14401,
+          "5": 7857
+        },
+        "critic_swaps_by_ante": {
+          "3": 5494,
+          "2": 1518,
+          "4": 4864,
+          "5": 1922
+        },
+        "critic_swaps": 13798,
+        "games_with_critic_swap": 7419
+      }
+    },
+    "paired_continued_minus_baseline": {
+      "wins": {
+        "delta": -0.0006510416666666666,
+        "ci95": [
+          -0.0015462239583333333,
+          0.000244140625
+        ],
+        "bootstrap_replicates_defined": 10000,
+        "candidate_only": 12,
+        "reference_only": 20,
+        "critic_only": 12,
+        "control_only": 20,
+        "exact_p_two_sided": 0.21532714972272515
+      },
+      "blinds": {
+        "delta": -0.2980143229166667,
+        "ci95": [
+          -0.3934733072916667,
+          -0.20418090820312504
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "bosses": {
+        "delta": -0.094970703125,
+        "ci95": [
+          -0.12605997721354167,
+          -0.06437174479166667
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "truncations": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "games_with_repeat": {
+        "delta": 0.653564453125,
+        "ci95": [
+          0.6446126302083334,
+          0.662353515625
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "purchases": {
+        "delta": -0.22452799479166666,
+        "ci95": [
+          -0.4232584635416667,
+          -0.02945556640625006
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "ante_1_reach": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "ante_2_reach": {
+        "delta": -0.004557291666666667,
+        "ci95": [
+          -0.010904947916666666,
+          0.0016276041666666667
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "ante_3_reach": {
+        "delta": -0.000244140625,
+        "ci95": [
+          -0.0078125,
+          0.007080078125
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "ante_4_reach": {
+        "delta": -0.00341796875,
+        "ci95": [
+          -0.012369791666666666,
+          0.005291748046874971
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "ante_5_reach": {
+        "delta": -0.018310546875,
+        "ci95": [
+          -0.028483072916666668,
+          -0.008463541666666666
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "ante_6_reach": {
+        "delta": -0.028564453125,
+        "ci95": [
+          -0.0361328125,
+          -0.020833333333333332
+        ],
+        "bootstrap_replicates_defined": 10000,
+        "critic_only": 990,
+        "control_only": 1341,
+        "exact_p_two_sided": 3.79202535670814e-13
+      },
+      "ante_7_reach": {
+        "delta": -0.014322916666666666,
+        "ci95": [
+          -0.0185546875,
+          -0.010335286458333334
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "ante_8_reach": {
+        "delta": -0.004638671875,
+        "ci95": [
+          -0.006673177083333333,
+          -0.002685546875
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "ante_1_clear": {
+        "delta": -0.00455729166666663,
+        "ci95": [
+          -0.010904947916666633,
+          0.0016276041666667407
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "ante_2_clear": {
+        "delta": 0.004420565129750864,
+        "ci95": [
+          -0.0013293702088210484,
+          0.010005458062155373
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "ante_3_clear": {
+        "delta": -0.0038361260057185875,
+        "ci95": [
+          -0.011370880628317329,
+          0.0037194873878573257
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "ante_4_clear": {
+        "delta": -0.021816331450342674,
+        "ci95": [
+          -0.033811297303351605,
+          -0.009967285882971643
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "ante_5_clear": {
+        "delta": -0.047256885070314225,
+        "ci95": [
+          -0.0620752747944254,
+          -0.03232393750518106
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "ante_6_clear": {
+        "delta": -0.05003599195370065,
+        "ci95": [
+          -0.0746911273464484,
+          -0.025864859754790564
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "ante_7_clear": {
+        "delta": -0.04188252851508367,
+        "ci95": [
+          -0.0939505662573762,
+          0.009267572791558034
+        ],
+        "bootstrap_replicates_defined": 10000
+      },
+      "ante_8_clear": {
+        "delta": 0.03959505061867266,
+        "ci95": [
+          -0.07065108319787768,
+          0.1534733873061724
+        ],
+        "bootstrap_replicates_defined": 10000
+      }
+    },
+    "promote_continued": false
+  },
+  "elapsed_seconds": 16503.40599920007
+}

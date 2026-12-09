@@ -1,0 +1,8 @@
+{
+  "source": "balatro-ai\\runs\\b44_shop_credit_1m\\shop_credit\\step_001000000.pt",
+  "checkpoint_sha256": "7914297ea859444284b28b8bcf2477d74087509914de35534d7efffae1412248",
+  "engine": "Jackdaw 0.3.1",
+  "scope": "exploratory fixed-latent-seed replay, no model updates",
+  "root_selection": "last recorded exit in Ante 4-5 with a public swap opportunity estimate, per replay",
+  "continuation": "forced exit for hold and swap, then frozen Shop Credit greedy"
+}

@@ -1,0 +1,83 @@
+{
+  "protocol_sha256": "8b88c67de605fe9b0d7f5b62aad3c95d3fc85fe89fd30d8e28cf5c20c6864c85",
+  "session_seconds": 96.5473102000251,
+  "paired_games": 512,
+  "shared_reached_6": 109,
+  "ante_7_reach": {
+    "control_count": 26,
+    "lookahead_count": 32,
+    "control_rate": 0.05078125,
+    "lookahead_rate": 0.0625,
+    "difference": 0.01171875,
+    "both": 23,
+    "ci95_paired_bootstrap": [
+      -0.001953125,
+      0.025390625
+    ],
+    "lookahead_only": 9,
+    "control_only": 3,
+    "exact_p_two_sided": 0.14599609375
+  },
+  "ante_6_clear_given_reached": {
+    "control_count": 26,
+    "lookahead_count": 32,
+    "control_rate": 0.23853211009174313,
+    "lookahead_rate": 0.29357798165137616,
+    "difference": 0.05504587155963303,
+    "both": 23,
+    "ci95_paired_bootstrap": [
+      -0.009174311926605505,
+      0.11926605504587157
+    ],
+    "lookahead_only": 9,
+    "control_only": 3,
+    "exact_p_two_sided": 0.14599609375
+  },
+  "blind_diagnostics": {
+    "Small": {
+      "control_starts": 109,
+      "control_cleared": 96,
+      "lookahead_starts": 109,
+      "lookahead_cleared": 107,
+      "choices": 695,
+      "searched": 690,
+      "deviations": 151,
+      "fallback_by_reason": {
+        "snapshot_cannot_represent_shaking": 1
+      }
+    },
+    "Big": {
+      "control_starts": 95,
+      "control_cleared": 65,
+      "lookahead_starts": 106,
+      "lookahead_cleared": 83,
+      "choices": 748,
+      "searched": 743,
+      "deviations": 300,
+      "fallback_by_reason": {
+        "snapshot_cannot_represent_shaking": 1
+      }
+    },
+    "Boss": {
+      "control_starts": 65,
+      "control_cleared": 26,
+      "lookahead_starts": 83,
+      "lookahead_cleared": 32,
+      "choices": 558,
+      "searched": 450,
+      "deviations": 254,
+      "fallback_by_reason": {
+        "public_snapshot_mismatch:deck": 11,
+        "ambiguous_face_down_hand": 29,
+        "pillar_hidden_play_history": 25,
+        "ambiguous_face_down_discard": 39,
+        "snapshot_cannot_represent_shaking": 1
+      }
+    }
+  },
+  "truncated": {
+    "control": 0,
+    "lookahead": 0
+  },
+  "verdict": "pilot_threshold_not_met"
+}

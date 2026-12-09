@@ -1,0 +1,399 @@
+{
+  "evaluation_version": "heldout-factored-v1",
+  "versions": {
+    "trainer": "factored-ppo-v1",
+    "model": "entity-mlp-pointer-ac-v1",
+    "observation": "player-onehot-v1",
+    "action": "factored-pointer-v1",
+    "jackdaw": "0.3.1"
+  },
+  "split": "validation",
+  "seed_offset": 0,
+  "options": {
+    "batch_size": 8,
+    "deck": "b_red",
+    "stake": 1,
+    "max_steps": 2000,
+    "policy_seed": 777
+  },
+  "checkpoints": [
+    {
+      "label": "ppo_640_0",
+      "path": "balatro-ai\\runs\\phase6_smoke\\latest.pt",
+      "sha256": "fba4244f63522e57938918bf492922cde813f9e3f971bcd882b49ce3ed7ba35e",
+      "steps": 640,
+      "training_config": {
+        "num_envs": 4,
+        "rollout_steps": 64,
+        "minibatch_size": 32,
+        "epochs": 2,
+        "learning_rate": 0.0003,
+        "gamma": 0.995,
+        "gae_lambda": 0.95,
+        "clip_range": 0.2,
+        "value_coef": 0.5,
+        "entropy_coef": 0.01,
+        "max_grad_norm": 0.5,
+        "target_kl": 0.03,
+        "seed": 0,
+        "deck": "b_red",
+        "stake": 1,
+        "max_steps": 2000,
+        "reward_profile": "progress",
+        "reward_config": {
+          "step_cost": 0.002,
+          "score_progress": 0.2,
+          "blind_clear": 0.5,
+          "boss_clear": 0.5,
+          "win": 5.0,
+          "loss": 0.0
+        }
+      }
+    }
+  ],
+  "reward_for_all_agents": "bounded-blind-progress-v1",
+  "summaries": {
+    "random": {
+      "episodes": 64,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_ci95_wilson": [
+        0.0,
+        0.056626022971156334
+      ],
+      "mean_ante": 1.0,
+      "max_ante": 1,
+      "mean_blinds": 0.0,
+      "blinds_sem": 0.0,
+      "mean_bosses": 0.0,
+      "first_blind_clear_rate": 0.0,
+      "truncated_rate": 0.0,
+      "mean_episode_return": -0.009871527777777792,
+      "mean_steps": 23.84375,
+      "total_steps": 1526,
+      "ante_distribution": {
+        "1": 64
+      },
+      "action_counts": {
+        "Discard": 193,
+        "PickPackCard": 4,
+        "PlayHand": 256,
+        "SelectBlind": 64,
+        "SellConsumable": 1,
+        "SkipBlind": 44,
+        "SkipPack": 1,
+        "SortHandRank": 228,
+        "SortHandSuit": 240,
+        "SwapHandLeft": 234,
+        "SwapHandRight": 261
+      },
+      "action_fractions": {
+        "Discard": 0.12647444298820446,
+        "PickPackCard": 0.002621231979030144,
+        "PlayHand": 0.16775884665792923,
+        "SelectBlind": 0.04193971166448231,
+        "SellConsumable": 0.000655307994757536,
+        "SkipBlind": 0.028833551769331587,
+        "SkipPack": 0.000655307994757536,
+        "SortHandRank": 0.14941022280471822,
+        "SortHandSuit": 0.15727391874180865,
+        "SwapHandLeft": 0.15334207077326342,
+        "SwapHandRight": 0.1710353866317169
+      },
+      "elapsed_seconds": 7.774947600031737,
+      "steps_per_sec": 196.27141924323334,
+      "policy_seconds": 0.5355611009872518,
+      "environment_seconds": 7.223136000102386
+    },
+    "visible_heuristic": {
+      "episodes": 64,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_ci95_wilson": [
+        0.0,
+        0.056626022971156334
+      ],
+      "mean_ante": 1.984375,
+      "max_ante": 5,
+      "mean_blinds": 4.09375,
+      "blinds_sem": 0.4723079258129322,
+      "mean_bosses": 0.984375,
+      "first_blind_clear_rate": 0.859375,
+      "truncated_rate": 0.0,
+      "mean_episode_return": 3.4326386560921733,
+      "mean_steps": 29.6875,
+      "total_steps": 1900,
+      "ante_distribution": {
+        "1": 32,
+        "2": 14,
+        "3": 8,
+        "4": 7,
+        "5": 3
+      },
+      "action_counts": {
+        "BuyCard": 180,
+        "CashOut": 262,
+        "NextRound": 262,
+        "PlayHand": 870,
+        "SelectBlind": 326
+      },
+      "action_fractions": {
+        "BuyCard": 0.09473684210526316,
+        "CashOut": 0.13789473684210526,
+        "NextRound": 0.13789473684210526,
+        "PlayHand": 0.45789473684210524,
+        "SelectBlind": 0.17157894736842105
+      },
+      "elapsed_seconds": 17.652449000044726,
+      "steps_per_sec": 107.6337906426007,
+      "policy_seconds": 7.929266600229312,
+      "environment_seconds": 9.705485100566875
+    },
+    "untrained_sampled": {
+      "episodes": 64,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_ci95_wilson": [
+        0.0,
+        0.056626022971156334
+      ],
+      "mean_ante": 1.0,
+      "max_ante": 1,
+      "mean_blinds": 0.0,
+      "blinds_sem": 0.0,
+      "mean_bosses": 0.0,
+      "first_blind_clear_rate": 0.0,
+      "truncated_rate": 0.0,
+      "mean_episode_return": -0.01026736111111112,
+      "mean_steps": 22.515625,
+      "total_steps": 1441,
+      "ante_distribution": {
+        "1": 64
+      },
+      "action_counts": {
+        "Discard": 183,
+        "PickPackCard": 3,
+        "PlayHand": 256,
+        "SelectBlind": 64,
+        "SellConsumable": 1,
+        "SkipBlind": 45,
+        "SkipPack": 3,
+        "SortHandRank": 211,
+        "SortHandSuit": 253,
+        "SwapHandLeft": 210,
+        "SwapHandRight": 211,
+        "UseConsumable": 1
+      },
+      "action_fractions": {
+        "Discard": 0.12699514226231784,
+        "PickPackCard": 0.002081887578070784,
+        "PlayHand": 0.17765440666204024,
+        "SelectBlind": 0.04441360166551006,
+        "SellConsumable": 0.0006939625260235947,
+        "SkipBlind": 0.031228313671061762,
+        "SkipPack": 0.002081887578070784,
+        "SortHandRank": 0.14642609299097847,
+        "SortHandSuit": 0.17557251908396945,
+        "SwapHandLeft": 0.1457321304649549,
+        "SwapHandRight": 0.14642609299097847,
+        "UseConsumable": 0.0006939625260235947
+      },
+      "elapsed_seconds": 17.217110000026878,
+      "steps_per_sec": 83.69581189861425,
+      "policy_seconds": 9.819591500039678,
+      "environment_seconds": 7.358673300535884
+    },
+    "untrained_greedy": {
+      "episodes": 64,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_ci95_wilson": [
+        0.0,
+        0.056626022971156334
+      ],
+      "mean_ante": 1.0,
+      "max_ante": 1,
+      "mean_blinds": 0.0,
+      "blinds_sem": 0.0,
+      "mean_bosses": 0.0,
+      "first_blind_clear_rate": 0.0,
+      "truncated_rate": 0.0,
+      "mean_episode_return": 0.02279166666666667,
+      "mean_steps": 5.0,
+      "total_steps": 320,
+      "ante_distribution": {
+        "1": 64
+      },
+      "action_counts": {
+        "PlayHand": 256,
+        "SelectBlind": 64
+      },
+      "action_fractions": {
+        "PlayHand": 0.8,
+        "SelectBlind": 0.2
+      },
+      "elapsed_seconds": 3.997205200023018,
+      "steps_per_sec": 80.05593508138068,
+      "policy_seconds": 2.191465499519836,
+      "environment_seconds": 1.78844770003343
+    },
+    "ppo_640_0_sampled": {
+      "episodes": 64,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_ci95_wilson": [
+        0.0,
+        0.056626022971156334
+      ],
+      "mean_ante": 1.0,
+      "max_ante": 1,
+      "mean_blinds": 0.0,
+      "blinds_sem": 0.0,
+      "mean_bosses": 0.0,
+      "first_blind_clear_rate": 0.0,
+      "truncated_rate": 0.0,
+      "mean_episode_return": 0.0026458333333333256,
+      "mean_steps": 18.6875,
+      "total_steps": 1196,
+      "ante_distribution": {
+        "1": 64
+      },
+      "action_counts": {
+        "Discard": 151,
+        "PickPackCard": 4,
+        "PlayHand": 256,
+        "SelectBlind": 64,
+        "SkipBlind": 43,
+        "SkipPack": 3,
+        "SortHandRank": 194,
+        "SortHandSuit": 164,
+        "SwapHandLeft": 165,
+        "SwapHandRight": 152
+      },
+      "action_fractions": {
+        "Discard": 0.1262541806020067,
+        "PickPackCard": 0.0033444816053511705,
+        "PlayHand": 0.2140468227424749,
+        "SelectBlind": 0.05351170568561873,
+        "SkipBlind": 0.03595317725752508,
+        "SkipPack": 0.002508361204013378,
+        "SortHandRank": 0.16220735785953178,
+        "SortHandSuit": 0.13712374581939799,
+        "SwapHandLeft": 0.13795986622073578,
+        "SwapHandRight": 0.12709030100334448
+      },
+      "elapsed_seconds": 16.81326669995906,
+      "steps_per_sec": 71.13430253282739,
+      "policy_seconds": 9.952293799666222,
+      "environment_seconds": 6.842808800574858
+    },
+    "ppo_640_0_greedy": {
+      "episodes": 64,
+      "wins": 0,
+      "win_rate": 0.0,
+      "win_rate_ci95_wilson": [
+        0.0,
+        0.056626022971156334
+      ],
+      "mean_ante": 1.0,
+      "max_ante": 1,
+      "mean_blinds": 0.0,
+      "blinds_sem": 0.0,
+      "mean_bosses": 0.0,
+      "first_blind_clear_rate": 0.0,
+      "truncated_rate": 0.0,
+      "mean_episode_return": 0.022656250000000003,
+      "mean_steps": 5.0,
+      "total_steps": 320,
+      "ante_distribution": {
+        "1": 64
+      },
+      "action_counts": {
+        "PlayHand": 256,
+        "SelectBlind": 64
+      },
+      "action_fractions": {
+        "PlayHand": 0.8,
+        "SelectBlind": 0.2
+      },
+      "elapsed_seconds": 4.951617900049314,
+      "steps_per_sec": 64.62534195072142,
+      "policy_seconds": 3.0189076999085955,
+      "environment_seconds": 1.9143441999331117
+    }
+  },
+  "paired_vs_random": {
+    "visible_heuristic": {
+      "mean_blind_difference": 4.09375,
+      "ci95_paired_bootstrap": [
+        3.1875,
+        5.015625
+      ],
+      "better": 55,
+      "tied": 9,
+      "worse": 0
+    },
+    "untrained_sampled": {
+      "mean_blind_difference": 0.0,
+      "ci95_paired_bootstrap": [
+        0.0,
+        0.0
+      ],
+      "better": 0,
+      "tied": 64,
+      "worse": 0
+    },
+    "untrained_greedy": {
+      "mean_blind_difference": 0.0,
+      "ci95_paired_bootstrap": [
+        0.0,
+        0.0
+      ],
+      "better": 0,
+      "tied": 64,
+      "worse": 0
+    },
+    "ppo_640_0_sampled": {
+      "mean_blind_difference": 0.0,
+      "ci95_paired_bootstrap": [
+        0.0,
+        0.0
+      ],
+      "better": 0,
+      "tied": 64,
+      "worse": 0
+    },
+    "ppo_640_0_greedy": {
+      "mean_blind_difference": 0.0,
+      "ci95_paired_bootstrap": [
+        0.0,
+        0.0
+      ],
+      "better": 0,
+      "tied": 64,
+      "worse": 0
+    }
+  },
+  "paired_vs_untrained": {
+    "ppo_640_0_sampled": {
+      "mean_blind_difference": 0.0,
+      "ci95_paired_bootstrap": [
+        0.0,
+        0.0
+      ],
+      "better": 0,
+      "tied": 64,
+      "worse": 0
+    },
+    "ppo_640_0_greedy": {
+      "mean_blind_difference": 0.0,
+      "ci95_paired_bootstrap": [
+        0.0,
+        0.0
+      ],
+      "better": 0,
+      "tied": 64,
+      "worse": 0
+    }
+  }
+}

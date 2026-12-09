@@ -1,0 +1,278 @@
+{
+  "protocol_sha256": "137a8dfeab3b1dfdb0712a5d36d18e7a1565c43793748e2da10875909b46c829",
+  "smoke": false,
+  "critic_sha256": "2f243d3035dbbeba24f3d0e3d3d982cb4a041340f3477e4264183bea733d6adb",
+  "metrics": [
+    "reached_ante8",
+    "won"
+  ],
+  "coverage": {
+    "train": {
+      "games": 192,
+      "shops": 192,
+      "shops_with_distinct_action": 182,
+      "duplicate_actions": 157,
+      "sampled_worlds": 1536,
+      "sampled_truncations": 0,
+      "natural_truncations": 0
+    },
+    "development": {
+      "games": 40,
+      "shops": 40,
+      "shops_with_distinct_action": 39,
+      "duplicate_actions": 33,
+      "sampled_worlds": 480,
+      "sampled_truncations": 0,
+      "natural_truncations": 0
+    },
+    "confirmation": {
+      "games": 2048,
+      "shops": 83,
+      "shops_with_distinct_action": 80,
+      "duplicate_actions": 71,
+      "sampled_worlds": 1992,
+      "sampled_truncations": 0,
+      "natural_truncations": 0
+    }
+  },
+  "development": {
+    "paired_delta_mse": 0.018580026924610138,
+    "epoch": 7
+  },
+  "selected_types": {
+    "v1": {
+      "OpenBooster": 11,
+      "swap": 16,
+      "standard": 39,
+      "RedeemVoucher": 2,
+      "BuyCard": 15
+    },
+    "v1_filtered": {
+      "OpenBooster": 12,
+      "swap": 16,
+      "standard": 45,
+      "RedeemVoucher": 3,
+      "BuyCard": 6,
+      "BuyAndUse": 1
+    },
+    "delta": {
+      "standard": 49,
+      "swap": 10,
+      "OpenBooster": 20,
+      "BuyCard": 2,
+      "BuyAndUse": 1,
+      "RedeemVoucher": 1
+    }
+  },
+  "summary": {
+    "sampled": {
+      "rates": {
+        "standard": [
+          0.18825301204819272,
+          0.03915662650602409
+        ],
+        "v1": [
+          0.17971887550200805,
+          0.04116465863453815
+        ],
+        "v1_filtered": [
+          0.18825301204819278,
+          0.04216867469879518
+        ],
+        "delta": [
+          0.19578313253012047,
+          0.03965863453815261
+        ]
+      },
+      "paired": {
+        "delta_minus_standard": {
+          "delta": [
+            0.007530120481927711,
+            0.0005020080321285142
+          ],
+          "ci95": [
+            [
+              -0.00602409638554217,
+              0.028112449799196793
+            ],
+            [
+              -0.002008032128514056,
+              0.0035140562248995987
+            ]
+          ],
+          "shops_improved": [
+            6,
+            3
+          ],
+          "shops_harmed": [
+            5,
+            3
+          ]
+        },
+        "delta_minus_v1": {
+          "delta": [
+            0.016064257028112455,
+            -0.0015060240963855422
+          ],
+          "ci95": [
+            [
+              -0.017080823293172682,
+              0.05321285140562249
+            ],
+            [
+              -0.009036144578313254,
+              0.005020080321285141
+            ]
+          ],
+          "shops_improved": [
+            11,
+            5
+          ],
+          "shops_harmed": [
+            9,
+            5
+          ]
+        },
+        "delta_minus_v1_filtered": {
+          "delta": [
+            0.007530120481927713,
+            -0.0025100401606425703
+          ],
+          "ci95": [
+            [
+              -0.022590361445783136,
+              0.040160642570281124
+            ],
+            [
+              -0.010040160642570281,
+              0.004016064257028112
+            ]
+          ],
+          "shops_improved": [
+            10,
+            3
+          ],
+          "shops_harmed": [
+            9,
+            5
+          ]
+        }
+      },
+      "paired_delta_rmse": {
+        "v1": [
+          0.2227922900816705,
+          0.09384583800305174
+        ],
+        "delta": [
+          0.22093221658842432,
+          0.11284136367974934
+        ]
+      }
+    },
+    "natural": {
+      "rates": {
+        "standard": [
+          0.1927710843373494,
+          0.04819277108433735
+        ],
+        "v1": [
+          0.18072289156626506,
+          0.04819277108433735
+        ],
+        "v1_filtered": [
+          0.1927710843373494,
+          0.04819277108433735
+        ],
+        "delta": [
+          0.20481927710843373,
+          0.03614457831325301
+        ]
+      },
+      "paired": {
+        "delta_minus_standard": {
+          "delta": [
+            0.012048192771084338,
+            -0.012048192771084338
+          ],
+          "ci95": [
+            [
+              0.0,
+              0.03614457831325301
+            ],
+            [
+              -0.03614457831325301,
+              0.0
+            ]
+          ],
+          "shops_improved": [
+            1,
+            0
+          ],
+          "shops_harmed": [
+            0,
+            1
+          ]
+        },
+        "delta_minus_v1": {
+          "delta": [
+            0.024096385542168676,
+            -0.012048192771084338
+          ],
+          "ci95": [
+            [
+              -0.03614457831325301,
+              0.08433734939759036
+            ],
+            [
+              -0.03614457831325301,
+              0.0
+            ]
+          ],
+          "shops_improved": [
+            4,
+            0
+          ],
+          "shops_harmed": [
+            2,
+            1
+          ]
+        },
+        "delta_minus_v1_filtered": {
+          "delta": [
+            0.012048192771084338,
+            -0.012048192771084338
+          ],
+          "ci95": [
+            [
+              -0.03614457831325301,
+              0.060240963855421686
+            ],
+            [
+              -0.03614457831325301,
+              0.0
+            ]
+          ],
+          "shops_improved": [
+            3,
+            0
+          ],
+          "shops_harmed": [
+            2,
+            1
+          ]
+        }
+      },
+      "paired_delta_rmse": {
+        "v1": [
+          0.35774364967459926,
+          0.1658305041525178
+        ],
+        "delta": [
+          0.35051598536956197,
+          0.17659625837632667
+        ]
+      }
+    }
+  },
+  "elapsed_seconds": 11774.567724700028
+}

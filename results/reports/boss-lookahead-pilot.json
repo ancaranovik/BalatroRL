@@ -1,0 +1,84 @@
+{
+  "protocol_sha256": "bff88e50f3014432ec39773ce804b950eb0884fb8738f66c95cc8569f207622c",
+  "session_seconds": 9885.769061399973,
+  "paired_games": 512,
+  "reach": {
+    "4": {
+      "control_count": 375,
+      "lookahead_count": 375,
+      "control_rate": 0.732421875,
+      "lookahead_rate": 0.732421875,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "lookahead_only": 0,
+      "control_only": 0
+    },
+    "5": {
+      "control_count": 258,
+      "lookahead_count": 289,
+      "control_rate": 0.50390625,
+      "lookahead_rate": 0.564453125,
+      "difference": 0.060546875,
+      "ci95": [
+        0.037109375,
+        0.083984375
+      ],
+      "lookahead_only": 36,
+      "control_only": 5
+    },
+    "6": {
+      "control_count": 94,
+      "lookahead_count": 134,
+      "control_rate": 0.18359375,
+      "lookahead_rate": 0.26171875,
+      "difference": 0.078125,
+      "ci95": [
+        0.05078125,
+        0.107421875
+      ],
+      "lookahead_only": 50,
+      "control_only": 10
+    }
+  },
+  "boss_coverage": {
+    "4": {
+      "control_starts": 353,
+      "control_cleared": 263,
+      "lookahead_starts": 355,
+      "lookahead_cleared": 298,
+      "choices": 2197,
+      "searched": 1700,
+      "deviations": 578,
+      "fallback_by_reason": {
+        "ambiguous_face_down_hand": 179,
+        "ambiguous_face_down_discard": 173,
+        "pillar_hidden_play_history": 69,
+        "public_snapshot_mismatch:deck": 46,
+        "snapshot_cannot_represent_shaking": 4
+      }
+    },
+    "5": {
+      "control_starts": 198,
+      "control_cleared": 94,
+      "lookahead_starts": 202,
+      "lookahead_cleared": 134,
+      "choices": 1366,
+      "searched": 1145,
+      "deviations": 602,
+      "fallback_by_reason": {
+        "ambiguous_face_down_hand": 61,
+        "ambiguous_face_down_discard": 85,
+        "pillar_hidden_play_history": 53,
+        "public_snapshot_mismatch:deck": 13
+      }
+    }
+  },
+  "truncated": {
+    "control": 0,
+    "lookahead": 0
+  },
+  "verdict": "positive_pilot"
+}

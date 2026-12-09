@@ -1,0 +1,165 @@
+{
+  "protocol_sha256": "253e55202f628ca7b5743970439ea6e9dd805ce700a455a83bd43069bb47fdd7",
+  "session_seconds": 14345.830913299927,
+  "preflight": null,
+  "games": 640,
+  "natural_games_reaching": {
+    "4": 484,
+    "5": 324,
+    "6": 112
+  },
+  "ante_4": {
+    "games": 484,
+    "blinds": 1441,
+    "ppo_cleared": 1280,
+    "lookahead_cleared": 1363,
+    "ppo_pass": 0.8882720333102012,
+    "lookahead_pass": 0.9458709229701596,
+    "difference": 0.05759888965995836,
+    "ci95": [
+      0.04419889502762431,
+      0.07147814018043026
+    ],
+    "saves": 100,
+    "harms": 17,
+    "ppo_truncated": 0,
+    "lookahead_truncated": 0
+  },
+  "ante_4_Small": {
+    "games": 484,
+    "blinds": 498,
+    "ppo_cleared": 487,
+    "lookahead_cleared": 495,
+    "ppo_pass": 0.9779116465863453,
+    "lookahead_pass": 0.9939759036144579,
+    "difference": 0.01606425702811245,
+    "ci95": [
+      0.006012024048096192,
+      0.028
+    ],
+    "saves": 8,
+    "harms": 0,
+    "ppo_truncated": 0,
+    "lookahead_truncated": 0
+  },
+  "ante_4_Big": {
+    "games": 473,
+    "blinds": 484,
+    "ppo_cleared": 464,
+    "lookahead_cleared": 475,
+    "ppo_pass": 0.9586776859504132,
+    "lookahead_pass": 0.981404958677686,
+    "difference": 0.022727272727272728,
+    "ci95": [
+      0.004149377593360996,
+      0.041407867494824016
+    ],
+    "saves": 16,
+    "harms": 5,
+    "ppo_truncated": 0,
+    "lookahead_truncated": 0
+  },
+  "ante_4_Boss": {
+    "games": 454,
+    "blinds": 459,
+    "ppo_cleared": 329,
+    "lookahead_cleared": 393,
+    "ppo_pass": 0.7167755991285403,
+    "lookahead_pass": 0.8562091503267973,
+    "difference": 0.1394335511982571,
+    "ci95": [
+      0.10262008733624454,
+      0.1782608695652174
+    ],
+    "saves": 76,
+    "harms": 12,
+    "ppo_truncated": 0,
+    "lookahead_truncated": 0
+  },
+  "ante_5": {
+    "games": 323,
+    "blinds": 861,
+    "ppo_cleared": 650,
+    "lookahead_cleared": 729,
+    "ppo_pass": 0.7549361207897793,
+    "lookahead_pass": 0.8466898954703833,
+    "difference": 0.09175377468060394,
+    "ci95": [
+      0.07037457434733257,
+      0.11421911421911422
+    ],
+    "saves": 91,
+    "harms": 12,
+    "ppo_truncated": 0,
+    "lookahead_truncated": 0
+  },
+  "ante_5_Small": {
+    "games": 323,
+    "blinds": 323,
+    "ppo_cleared": 299,
+    "lookahead_cleared": 315,
+    "ppo_pass": 0.9256965944272446,
+    "lookahead_pass": 0.9752321981424149,
+    "difference": 0.04953560371517028,
+    "ci95": [
+      0.021671826625386997,
+      0.07739938080495357
+    ],
+    "saves": 19,
+    "harms": 3,
+    "ppo_truncated": 0,
+    "lookahead_truncated": 0
+  },
+  "ante_5_Big": {
+    "games": 299,
+    "blinds": 299,
+    "ppo_cleared": 239,
+    "lookahead_cleared": 270,
+    "ppo_pass": 0.7993311036789298,
+    "lookahead_pass": 0.903010033444816,
+    "difference": 0.10367892976588629,
+    "ci95": [
+      0.06688963210702341,
+      0.14046822742474915
+    ],
+    "saves": 34,
+    "harms": 3,
+    "ppo_truncated": 0,
+    "lookahead_truncated": 0
+  },
+  "ante_5_Boss": {
+    "games": 239,
+    "blinds": 239,
+    "ppo_cleared": 112,
+    "lookahead_cleared": 144,
+    "ppo_pass": 0.4686192468619247,
+    "lookahead_pass": 0.602510460251046,
+    "difference": 0.13389121338912133,
+    "ci95": [
+      0.08368200836820083,
+      0.18828451882845187
+    ],
+    "saves": 38,
+    "harms": 6,
+    "ppo_truncated": 0,
+    "lookahead_truncated": 0
+  },
+  "coverage": {
+    "choice_decisions": 14321,
+    "candidates": 110579,
+    "searched": 13020,
+    "deviations": 2822,
+    "fallback_by_reason": {
+      "ambiguous_face_down_hand": 444,
+      "ambiguous_face_down_discard": 448,
+      "public_snapshot_mismatch:deck": 96,
+      "pillar_hidden_play_history": 160,
+      "snapshot_cannot_represent_shaking": 72
+    },
+    "searched_fraction": 0.9091543886600097,
+    "fallback_fraction": 0.08518958173311919,
+    "mean_candidates": 7.721457998743104
+  },
+  "root_seconds_mean": 48.72788365747048,
+  "verdict": "inconclusive"
+}

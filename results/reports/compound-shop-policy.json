@@ -1,0 +1,2491 @@
+{
+  "pilot": {
+    "protocol": "shop-compound-swap-v1",
+    "seed": 46001,
+    "threads": 1,
+    "smoke": false,
+    "arms": {
+      "control": "phase",
+      "swap": "phase-swap"
+    },
+    "milestones": [
+      0,
+      51200,
+      102400
+    ],
+    "source_sha256": "7914297ea859444284b28b8bcf2477d74087509914de35534d7efffae1412248",
+    "resume_step": 0,
+    "resume_from": null
+  },
+  "panel": "final",
+  "step": 102400,
+  "decoding": "greedy",
+  "arms": {
+    "control": {
+      "summary": {
+        "episodes": 192,
+        "wins": 1,
+        "win_rate": 0.005208333333333333,
+        "win_rate_ci95_wilson": [
+          0.0009199674643243817,
+          0.02890822021388086
+        ],
+        "mean_ante": 4.057291666666667,
+        "max_ante": 9,
+        "mean_blinds": 10.875,
+        "blinds_sem": 0.33974794321888985,
+        "mean_bosses": 3.140625,
+        "first_blind_clear_rate": 0.96875,
+        "truncated_rate": 0.0,
+        "mean_episode_return": 8.947016845501139,
+        "mean_steps": 201.48958333333334,
+        "total_steps": 38686,
+        "ante_distribution": {
+          "1": 18,
+          "2": 6,
+          "3": 33,
+          "4": 62,
+          "5": 48,
+          "6": 16,
+          "7": 7,
+          "8": 1,
+          "9": 1
+        },
+        "repeated_reorders": 2569,
+        "repeated_reorder_rate": 0.06640645194644057,
+        "one_hand_clears": 1135,
+        "one_hand_clear_rate": 0.5435823754789272,
+        "mean_hands_used_on_clear": 1.7801724137931034,
+        "mean_hands_left_on_clear": 2.2131226053639845,
+        "action_counts": {
+          "BuyAndUse": 485,
+          "BuyCard": 1073,
+          "CashOut": 2087,
+          "Discard": 8892,
+          "NextRound": 2087,
+          "OpenBooster": 1841,
+          "PickPackCard": 1554,
+          "PlayHand": 4485,
+          "RedeemVoucher": 237,
+          "Reroll": 56,
+          "RerollBoss": 3,
+          "SelectBlind": 2279,
+          "SellConsumable": 285,
+          "SkipPack": 330,
+          "SwapHandLeft": 5303,
+          "SwapHandRight": 610,
+          "SwapJokersLeft": 2815,
+          "SwapJokersRight": 3714,
+          "UseConsumable": 550
+        },
+        "action_fractions": {
+          "BuyAndUse": 0.012536835030760482,
+          "BuyCard": 0.027736131934032984,
+          "CashOut": 0.05394716434886005,
+          "Discard": 0.2298505919454066,
+          "NextRound": 0.05394716434886005,
+          "OpenBooster": 0.04758827482810319,
+          "PickPackCard": 0.04016957038722018,
+          "PlayHand": 0.1159334126040428,
+          "RedeemVoucher": 0.0061262472212169775,
+          "Reroll": 0.0014475520860259526,
+          "RerollBoss": 7.754743317996174e-05,
+          "SelectBlind": 0.05891020007237761,
+          "SellConsumable": 0.007367006152096366,
+          "SkipPack": 0.008530217649795791,
+          "SwapHandLeft": 0.13707801271777903,
+          "SwapHandRight": 0.015767978079925554,
+          "SwapJokersLeft": 0.07276534146719743,
+          "SwapJokersRight": 0.09600372227679264,
+          "UseConsumable": 0.01421702941632632
+        },
+        "elapsed_seconds": 277.83141460001934,
+        "steps_per_sec": 139.24271326802403,
+        "policy_seconds": 189.80951649913914,
+        "environment_seconds": 87.9885968012677,
+        "by_ante": {
+          "1": {
+            "reached": 192,
+            "cleared": 174,
+            "reach_rate": 1.0,
+            "conditional_clear_rate": 0.90625
+          },
+          "2": {
+            "reached": 174,
+            "cleared": 168,
+            "reach_rate": 0.90625,
+            "conditional_clear_rate": 0.9655172413793104
+          },
+          "3": {
+            "reached": 168,
+            "cleared": 135,
+            "reach_rate": 0.875,
+            "conditional_clear_rate": 0.8035714285714286
+          },
+          "4": {
+            "reached": 135,
+            "cleared": 74,
+            "reach_rate": 0.703125,
+            "conditional_clear_rate": 0.5481481481481482
+          },
+          "5": {
+            "reached": 74,
+            "cleared": 26,
+            "reach_rate": 0.3854166666666667,
+            "conditional_clear_rate": 0.35135135135135137
+          },
+          "6": {
+            "reached": 26,
+            "cleared": 9,
+            "reach_rate": 0.13541666666666666,
+            "conditional_clear_rate": 0.34615384615384615
+          },
+          "7": {
+            "reached": 9,
+            "cleared": 2,
+            "reach_rate": 0.046875,
+            "conditional_clear_rate": 0.2222222222222222
+          },
+          "8": {
+            "reached": 2,
+            "cleared": 1,
+            "reach_rate": 0.010416666666666666,
+            "conditional_clear_rate": 0.5
+          }
+        },
+        "games_with_repeat": 141,
+        "games_with_repeat_rate": 0.734375,
+        "purchase_counts": {
+          "BuyCard": 1073,
+          "OpenBooster": 1841,
+          "RedeemVoucher": 237,
+          "BuyAndUse": 485
+        },
+        "purchases_per_game": 18.9375,
+        "phase_samples": {
+          "blind_select": 4294,
+          "selecting_hand": 20525,
+          "round_eval": 2468,
+          "shop": 8791,
+          "pack_opening": 2608
+        },
+        "decoding_trace": {
+          "blind_select/RerollBoss/type": {
+            "tokens": 3,
+            "stop_tokens": 0,
+            "choices": 3,
+            "base_top1": 0.3556583523750305,
+            "base_top1_minus_top2": 0.0676850179831187,
+            "base_entropy": 1.3299785455067952,
+            "used_entropy": 1.3299785455067952,
+            "base_normalized_entropy": 0.7709363886910093,
+            "nongreedy": 0.0
+          },
+          "blind_select/SelectBlind/type": {
+            "tokens": 2279,
+            "stop_tokens": 0,
+            "choices": 2279,
+            "base_top1": 0.5706878539212391,
+            "base_top1_minus_top2": 0.2975836629117461,
+            "base_entropy": 0.8658031941791167,
+            "used_entropy": 0.8658031941791167,
+            "base_normalized_entropy": 0.5671058487002067,
+            "nongreedy": 0.0
+          },
+          "blind_select/SellConsumable/entity": {
+            "tokens": 1,
+            "stop_tokens": 0,
+            "choices": 0
+          },
+          "blind_select/SellConsumable/type": {
+            "tokens": 1,
+            "stop_tokens": 0,
+            "choices": 1,
+            "base_top1": 0.3409374952316284,
+            "base_top1_minus_top2": 0.028867393732070923,
+            "base_entropy": 1.327405571937561,
+            "used_entropy": 1.327405571937561,
+            "base_normalized_entropy": 0.8247634541738886,
+            "nongreedy": 0.0
+          },
+          "blind_select/SwapJokersLeft/entity": {
+            "tokens": 27,
+            "stop_tokens": 0,
+            "choices": 27,
+            "base_top1": 0.6174267453176004,
+            "base_top1_minus_top2": 0.40023929874102276,
+            "base_entropy": 0.9688519360842528,
+            "used_entropy": 0.9688519360842528,
+            "base_normalized_entropy": 0.73927102257392,
+            "nongreedy": 0.0
+          },
+          "blind_select/SwapJokersLeft/type": {
+            "tokens": 27,
+            "stop_tokens": 0,
+            "choices": 27,
+            "base_top1": 0.3954728345076243,
+            "base_top1_minus_top2": 0.010986716658980758,
+            "base_entropy": 1.0669608116149902,
+            "used_entropy": 1.0669608116149902,
+            "base_normalized_entropy": 0.729718615928888,
+            "nongreedy": 0.0
+          },
+          "blind_select/SwapJokersRight/entity": {
+            "tokens": 1984,
+            "stop_tokens": 0,
+            "choices": 1779,
+            "base_top1": 0.3626763648769707,
+            "base_top1_minus_top2": 0.08407394785670634,
+            "base_entropy": 1.26351788125727,
+            "used_entropy": 1.26351788125727,
+            "base_normalized_entropy": 0.9752182092605197,
+            "nongreedy": 0.0
+          },
+          "blind_select/SwapJokersRight/type": {
+            "tokens": 1984,
+            "stop_tokens": 0,
+            "choices": 1984,
+            "base_top1": 0.5048879872136298,
+            "base_top1_minus_top2": 0.24107258570110124,
+            "base_entropy": 1.022844866669226,
+            "used_entropy": 1.022844866669226,
+            "base_normalized_entropy": 0.6693025951594076,
+            "nongreedy": 0.0
+          },
+          "blind_select/entity": {
+            "tokens": 2012,
+            "stop_tokens": 0,
+            "choices": 1806,
+            "base_top1": 0.36648492538189703,
+            "base_top1_minus_top2": 0.08880067237158815,
+            "base_entropy": 1.259112576429102,
+            "used_entropy": 1.259112576429102,
+            "base_normalized_entropy": 0.9716907596256701,
+            "nongreedy": 0.0
+          },
+          "blind_select/type": {
+            "tokens": 4294,
+            "stop_tokens": 0,
+            "choices": 4294,
+            "base_top1": 0.5389802200285068,
+            "base_top1_minus_top2": 0.2694480068943475,
+            "base_entropy": 0.9400593800950189,
+            "used_entropy": 0.9400593800950189,
+            "base_normalized_entropy": 0.6155497329376713,
+            "nongreedy": 0.0
+          },
+          "card": {
+            "tokens": 51834,
+            "stop_tokens": 13643,
+            "choices": 38483,
+            "base_top1": 0.6764574182664543,
+            "base_top1_minus_top2": 0.5059550928697174,
+            "base_entropy": 0.7917455789799945,
+            "used_entropy": 0.7917455789799945,
+            "base_normalized_entropy": 0.46801409822291623,
+            "nongreedy": 0.0
+          },
+          "entity": {
+            "tokens": 18467,
+            "stop_tokens": 0,
+            "choices": 15031,
+            "base_top1": 0.3955133337222422,
+            "base_top1_minus_top2": 0.18726042975722954,
+            "base_entropy": 1.3267379172916536,
+            "used_entropy": 1.3267379172916536,
+            "base_normalized_entropy": 0.8628555904184554,
+            "nongreedy": 0.0
+          },
+          "pack_opening/PickPackCard/card": {
+            "tokens": 328,
+            "stop_tokens": 127,
+            "choices": 193,
+            "base_top1": 0.4301016692052851,
+            "base_top1_minus_top2": 0.20444133692454797,
+            "base_entropy": 1.3900661846198181,
+            "used_entropy": 1.3900661846198181,
+            "base_normalized_entropy": 0.74824161324066,
+            "nongreedy": 0.0
+          },
+          "pack_opening/PickPackCard/entity": {
+            "tokens": 1554,
+            "stop_tokens": 0,
+            "choices": 1551,
+            "base_top1": 0.7848295134490417,
+            "base_top1_minus_top2": 0.6374818295778419,
+            "base_entropy": 0.5117968764315599,
+            "used_entropy": 0.5117968764315599,
+            "base_normalized_entropy": 0.4507161179776249,
+            "nongreedy": 0.0
+          },
+          "pack_opening/PickPackCard/type": {
+            "tokens": 1554,
+            "stop_tokens": 0,
+            "choices": 1554,
+            "base_top1": 0.7526099442706912,
+            "base_top1_minus_top2": 0.5999725867000479,
+            "base_entropy": 0.6507720841777818,
+            "used_entropy": 0.6507720841777818,
+            "base_normalized_entropy": 0.3794181755484452,
+            "nongreedy": 0.0
+          },
+          "pack_opening/SellConsumable/entity": {
+            "tokens": 6,
+            "stop_tokens": 0,
+            "choices": 2,
+            "base_top1": 0.702351987361908,
+            "base_top1_minus_top2": 0.4047040194272995,
+            "base_entropy": 0.5836729407310486,
+            "used_entropy": 0.5836729407310486,
+            "base_normalized_entropy": 0.8420620570937617,
+            "nongreedy": 0.0
+          },
+          "pack_opening/SellConsumable/type": {
+            "tokens": 6,
+            "stop_tokens": 0,
+            "choices": 6,
+            "base_top1": 0.44034893810749054,
+            "base_top1_minus_top2": 0.13577878971894583,
+            "base_entropy": 1.1357403794924419,
+            "used_entropy": 1.1357403794924419,
+            "base_normalized_entropy": 0.705675174368645,
+            "nongreedy": 0.0
+          },
+          "pack_opening/SkipPack/type": {
+            "tokens": 330,
+            "stop_tokens": 0,
+            "choices": 330,
+            "base_top1": 0.5720506745757479,
+            "base_top1_minus_top2": 0.2825138036048774,
+            "base_entropy": 0.9311485144225033,
+            "used_entropy": 0.9311485144225033,
+            "base_normalized_entropy": 0.5566516100502013,
+            "nongreedy": 0.0
+          },
+          "pack_opening/SwapHandRight/entity": {
+            "tokens": 610,
+            "stop_tokens": 0,
+            "choices": 610,
+            "base_top1": 0.17219735154362975,
+            "base_top1_minus_top2": 0.010906029138408723,
+            "base_entropy": 1.9344940035069575,
+            "used_entropy": 1.9344940035069575,
+            "base_normalized_entropy": 0.9951654922909778,
+            "nongreedy": 0.0
+          },
+          "pack_opening/SwapHandRight/type": {
+            "tokens": 610,
+            "stop_tokens": 0,
+            "choices": 610,
+            "base_top1": 0.43037061666856047,
+            "base_top1_minus_top2": 0.13354643197333227,
+            "base_entropy": 1.2784886989437165,
+            "used_entropy": 1.2784886989437165,
+            "base_normalized_entropy": 0.6569651050845244,
+            "nongreedy": 0.0
+          },
+          "pack_opening/SwapJokersLeft/entity": {
+            "tokens": 45,
+            "stop_tokens": 0,
+            "choices": 45,
+            "base_top1": 0.384491409195794,
+            "base_top1_minus_top2": 0.09559138615926106,
+            "base_entropy": 1.2694137824906244,
+            "used_entropy": 1.2694137824906244,
+            "base_normalized_entropy": 0.9156884844176629,
+            "nongreedy": 0.0
+          },
+          "pack_opening/SwapJokersLeft/type": {
+            "tokens": 45,
+            "stop_tokens": 0,
+            "choices": 45,
+            "base_top1": 0.6143406126234267,
+            "base_top1_minus_top2": 0.2663342899746365,
+            "base_entropy": 0.762357747554779,
+            "used_entropy": 0.762357747554779,
+            "base_normalized_entropy": 0.54992487089028,
+            "nongreedy": 0.0
+          },
+          "pack_opening/UseConsumable/card": {
+            "tokens": 140,
+            "stop_tokens": 51,
+            "choices": 89,
+            "base_top1": 0.40615710013368156,
+            "base_top1_minus_top2": 0.18819161948193325,
+            "base_entropy": 1.448084578420339,
+            "used_entropy": 1.448084578420339,
+            "base_normalized_entropy": 0.8175983275854007,
+            "nongreedy": 0.0
+          },
+          "pack_opening/UseConsumable/entity": {
+            "tokens": 63,
+            "stop_tokens": 0,
+            "choices": 13,
+            "base_top1": 0.6397110957365769,
+            "base_top1_minus_top2": 0.27942219605812657,
+            "base_entropy": 0.608677904193218,
+            "used_entropy": 0.608677904193218,
+            "base_normalized_entropy": 0.8781365938782433,
+            "nongreedy": 0.0
+          },
+          "pack_opening/UseConsumable/type": {
+            "tokens": 63,
+            "stop_tokens": 0,
+            "choices": 63,
+            "base_top1": 0.7639630067916143,
+            "base_top1_minus_top2": 0.661684177697651,
+            "base_entropy": 0.8797631339421348,
+            "used_entropy": 0.8797631339421348,
+            "base_normalized_entropy": 0.4016248696341991,
+            "nongreedy": 0.0
+          },
+          "pack_opening/card": {
+            "tokens": 468,
+            "stop_tokens": 178,
+            "choices": 282,
+            "base_top1": 0.4225446952784315,
+            "base_top1_minus_top2": 0.19931288000116956,
+            "base_entropy": 1.4083769542944504,
+            "used_entropy": 1.4083769542944504,
+            "base_normalized_entropy": 0.7701307890444972,
+            "nongreedy": 0.0
+          },
+          "pack_opening/entity": {
+            "tokens": 2278,
+            "stop_tokens": 0,
+            "choices": 2221,
+            "base_top1": 0.6075344535948617,
+            "base_top1_minus_top2": 0.4521073860488245,
+            "base_entropy": 0.9185241226171299,
+            "used_entropy": 0.9185241226171299,
+            "base_normalized_entropy": 0.6125247775390318,
+            "nongreedy": 0.0
+          },
+          "pack_opening/type": {
+            "tokens": 2608,
+            "stop_tokens": 0,
+            "choices": 2608,
+            "base_top1": 0.6515627848155843,
+            "base_top1_minus_top2": 0.44537427047827494,
+            "base_entropy": 0.8416420833138958,
+            "used_entropy": 0.8416420833138958,
+            "base_normalized_entropy": 0.4709902711823779,
+            "nongreedy": 0.0
+          },
+          "round_eval/CashOut/type": {
+            "tokens": 2087,
+            "stop_tokens": 0,
+            "choices": 1900,
+            "base_top1": 0.6491753260242311,
+            "base_top1_minus_top2": 0.33946290712607535,
+            "base_entropy": 0.7088009424609107,
+            "used_entropy": 0.7088009424609107,
+            "base_normalized_entropy": 0.5099652083064189,
+            "nongreedy": 0.0
+          },
+          "round_eval/SellConsumable/entity": {
+            "tokens": 2,
+            "stop_tokens": 0,
+            "choices": 0
+          },
+          "round_eval/SellConsumable/type": {
+            "tokens": 2,
+            "stop_tokens": 0,
+            "choices": 2,
+            "base_top1": 0.40158648788928986,
+            "base_top1_minus_top2": 0.04856213927268982,
+            "base_entropy": 1.1605676412582397,
+            "used_entropy": 1.1605676412582397,
+            "base_normalized_entropy": 0.7211012194331914,
+            "nongreedy": 0.0
+          },
+          "round_eval/SwapJokersLeft/entity": {
+            "tokens": 354,
+            "stop_tokens": 0,
+            "choices": 276,
+            "base_top1": 0.4369295626014903,
+            "base_top1_minus_top2": 0.13289994346922723,
+            "base_entropy": 1.1163571459659631,
+            "used_entropy": 1.1163571459659631,
+            "base_normalized_entropy": 0.9354159216858008,
+            "nongreedy": 0.0
+          },
+          "round_eval/SwapJokersLeft/type": {
+            "tokens": 354,
+            "stop_tokens": 0,
+            "choices": 354,
+            "base_top1": 0.5181540499130884,
+            "base_top1_minus_top2": 0.09893468872638746,
+            "base_entropy": 0.8708610990963414,
+            "used_entropy": 0.8708610990963414,
+            "base_normalized_entropy": 0.6281934944847016,
+            "nongreedy": 0.0
+          },
+          "round_eval/UseConsumable/entity": {
+            "tokens": 25,
+            "stop_tokens": 0,
+            "choices": 2,
+            "base_top1": 0.7855724990367889,
+            "base_top1_minus_top2": 0.5711449682712555,
+            "base_entropy": 0.3886369839310646,
+            "used_entropy": 0.3886369839310646,
+            "base_normalized_entropy": 0.5606846494233907,
+            "nongreedy": 0.0
+          },
+          "round_eval/UseConsumable/type": {
+            "tokens": 25,
+            "stop_tokens": 0,
+            "choices": 25,
+            "base_top1": 0.946069495677948,
+            "base_top1_minus_top2": 0.9236050176620484,
+            "base_entropy": 0.26683093547821046,
+            "used_entropy": 0.26683093547821046,
+            "base_normalized_entropy": 0.14892118058299947,
+            "nongreedy": 0.0
+          },
+          "round_eval/entity": {
+            "tokens": 381,
+            "stop_tokens": 0,
+            "choices": 278,
+            "base_top1": 0.43943778516577303,
+            "base_top1_minus_top2": 0.13605278537427778,
+            "base_entropy": 1.1111217491167913,
+            "used_entropy": 1.1111217491167913,
+            "base_normalized_entropy": 0.9327200132522583,
+            "nongreedy": 0.0
+          },
+          "round_eval/type": {
+            "tokens": 2468,
+            "stop_tokens": 0,
+            "choices": 2281,
+            "base_top1": 0.6318783706633054,
+            "base_top1_minus_top2": 0.30828130340586624,
+            "base_entropy": 0.7295039580996524,
+            "used_entropy": 0.7295039580996524,
+            "base_normalized_entropy": 0.5245417031053127,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/Discard/card": {
+            "tokens": 26947,
+            "stop_tokens": 8892,
+            "choices": 18058,
+            "base_top1": 0.6179865466851421,
+            "base_top1_minus_top2": 0.4192026351932434,
+            "base_entropy": 0.9695439049290535,
+            "used_entropy": 0.9695439049290535,
+            "base_normalized_entropy": 0.5704728275785454,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/Discard/type": {
+            "tokens": 8892,
+            "stop_tokens": 0,
+            "choices": 8892,
+            "base_top1": 0.4424502008045331,
+            "base_top1_minus_top2": 0.26921411365391273,
+            "base_entropy": 1.5421886909191693,
+            "used_entropy": 1.5421886909191693,
+            "base_normalized_entropy": 0.7088885649274692,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/PlayHand/card": {
+            "tokens": 24184,
+            "stop_tokens": 4485,
+            "choices": 19998,
+            "base_top1": 0.7349742342169249,
+            "base_top1_minus_top2": 0.5911536266935421,
+            "base_entropy": 0.6172290704257755,
+            "used_entropy": 0.6172290704257755,
+            "base_normalized_entropy": 0.36823465697240554,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/PlayHand/type": {
+            "tokens": 4485,
+            "stop_tokens": 0,
+            "choices": 4485,
+            "base_top1": 0.47076178848942785,
+            "base_top1_minus_top2": 0.2712490169067712,
+            "base_entropy": 1.3491013051626017,
+            "used_entropy": 1.3491013051626017,
+            "base_normalized_entropy": 0.6612946946869345,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/SwapHandLeft/entity": {
+            "tokens": 5303,
+            "stop_tokens": 0,
+            "choices": 5303,
+            "base_top1": 0.16311433033916875,
+            "base_top1_minus_top2": 0.012102482332871721,
+            "base_entropy": 1.9517477659061453,
+            "used_entropy": 1.9517477659061453,
+            "base_normalized_entropy": 0.9979226116974022,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/SwapHandLeft/type": {
+            "tokens": 5303,
+            "stop_tokens": 0,
+            "choices": 5303,
+            "base_top1": 0.3850105700038996,
+            "base_top1_minus_top2": 0.0832293979232095,
+            "base_entropy": 1.522177610985405,
+            "used_entropy": 1.522177610985405,
+            "base_normalized_entropy": 0.7334366015241547,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/SwapJokersRight/entity": {
+            "tokens": 1730,
+            "stop_tokens": 0,
+            "choices": 1473,
+            "base_top1": 0.35834066659839314,
+            "base_top1_minus_top2": 0.07851834882503453,
+            "base_entropy": 1.2663126068906725,
+            "used_entropy": 1.2663126068906725,
+            "base_normalized_entropy": 0.9782071339508105,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/SwapJokersRight/type": {
+            "tokens": 1730,
+            "stop_tokens": 0,
+            "choices": 1730,
+            "base_top1": 0.3189230528353267,
+            "base_top1_minus_top2": 0.05805026919855548,
+            "base_entropy": 1.6455422516503087,
+            "used_entropy": 1.6455422516503087,
+            "base_normalized_entropy": 0.7906980555306248,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/UseConsumable/card": {
+            "tokens": 235,
+            "stop_tokens": 88,
+            "choices": 145,
+            "base_top1": 0.3816374287523072,
+            "base_top1_minus_top2": 0.15594616419282453,
+            "base_entropy": 1.518703649604115,
+            "used_entropy": 1.518703649604115,
+            "base_normalized_entropy": 0.8817563369276528,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/UseConsumable/entity": {
+            "tokens": 115,
+            "stop_tokens": 0,
+            "choices": 7,
+            "base_top1": 0.7472974061965942,
+            "base_top1_minus_top2": 0.4945948209081377,
+            "base_entropy": 0.47572674070085796,
+            "used_entropy": 0.47572674070085796,
+            "base_normalized_entropy": 0.6863286096273976,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/UseConsumable/type": {
+            "tokens": 115,
+            "stop_tokens": 0,
+            "choices": 115,
+            "base_top1": 0.49782228132952816,
+            "base_top1_minus_top2": 0.34336193981377977,
+            "base_entropy": 1.6003720314606376,
+            "used_entropy": 1.6003720314606376,
+            "base_normalized_entropy": 0.6836995350896418,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/card": {
+            "tokens": 51366,
+            "stop_tokens": 13465,
+            "choices": 38201,
+            "base_top1": 0.6783318034365446,
+            "base_top1_minus_top2": 0.508218727435015,
+            "base_entropy": 0.7871936026485197,
+            "used_entropy": 0.7871936026485197,
+            "base_normalized_entropy": 0.4657838710871954,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/entity": {
+            "tokens": 7148,
+            "stop_tokens": 0,
+            "choices": 6783,
+            "base_top1": 0.20611266070048964,
+            "base_top1_minus_top2": 0.027023316434741495,
+            "base_entropy": 1.801375049349131,
+            "used_entropy": 1.801375049349131,
+            "base_normalized_entropy": 0.9933196252997578,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/type": {
+            "tokens": 20525,
+            "stop_tokens": 0,
+            "choices": 20525,
+            "base_top1": 0.4236945823833219,
+            "base_top1_minus_top2": 0.20422328016644709,
+            "base_entropy": 1.5038635782380576,
+            "used_entropy": 1.5038635782380576,
+            "base_normalized_entropy": 0.7115854424112995,
+            "nongreedy": 0.0
+          },
+          "shop/BuyAndUse/entity": {
+            "tokens": 485,
+            "stop_tokens": 0,
+            "choices": 53,
+            "base_top1": 0.7513137257324075,
+            "base_top1_minus_top2": 0.5026274447171193,
+            "base_entropy": 0.501759944237628,
+            "used_entropy": 0.501759944237628,
+            "base_normalized_entropy": 0.723886583268349,
+            "nongreedy": 0.0
+          },
+          "shop/BuyAndUse/type": {
+            "tokens": 485,
+            "stop_tokens": 0,
+            "choices": 485,
+            "base_top1": 0.6887388137197986,
+            "base_top1_minus_top2": 0.4509111231135339,
+            "base_entropy": 0.7977915191811692,
+            "used_entropy": 0.7977915191811692,
+            "base_normalized_entropy": 0.384908324750079,
+            "nongreedy": 0.0
+          },
+          "shop/BuyCard/entity": {
+            "tokens": 1073,
+            "stop_tokens": 0,
+            "choices": 539,
+            "base_top1": 0.9010193230712126,
+            "base_top1_minus_top2": 0.8021006919789182,
+            "base_entropy": 0.2267375953328196,
+            "used_entropy": 0.2267375953328196,
+            "base_normalized_entropy": 0.3260721437768968,
+            "nongreedy": 0.0
+          },
+          "shop/BuyCard/type": {
+            "tokens": 1073,
+            "stop_tokens": 0,
+            "choices": 1073,
+            "base_top1": 0.8571987641490961,
+            "base_top1_minus_top2": 0.7486870403280907,
+            "base_entropy": 0.3807824918546692,
+            "used_entropy": 0.3807824918546692,
+            "base_normalized_entropy": 0.19840050467983336,
+            "nongreedy": 0.0
+          },
+          "shop/NextRound/type": {
+            "tokens": 2087,
+            "stop_tokens": 0,
+            "choices": 2087,
+            "base_top1": 0.790914577434208,
+            "base_top1_minus_top2": 0.620018806221043,
+            "base_entropy": 0.5283143525685093,
+            "used_entropy": 0.5283143525685093,
+            "base_normalized_entropy": 0.3578081132434834,
+            "nongreedy": 0.0
+          },
+          "shop/OpenBooster/entity": {
+            "tokens": 1841,
+            "stop_tokens": 0,
+            "choices": 1150,
+            "base_top1": 0.7468331805519436,
+            "base_top1_minus_top2": 0.49366636151852816,
+            "base_entropy": 0.44692008369075864,
+            "used_entropy": 0.44692008369075864,
+            "base_normalized_entropy": 0.6447693884143371,
+            "nongreedy": 0.0
+          },
+          "shop/OpenBooster/type": {
+            "tokens": 1841,
+            "stop_tokens": 0,
+            "choices": 1841,
+            "base_top1": 0.678566011072565,
+            "base_top1_minus_top2": 0.49116088541417846,
+            "base_entropy": 0.8164340658826345,
+            "used_entropy": 0.8164340658826345,
+            "base_normalized_entropy": 0.44565384764120897,
+            "nongreedy": 0.0
+          },
+          "shop/RedeemVoucher/entity": {
+            "tokens": 237,
+            "stop_tokens": 0,
+            "choices": 0
+          },
+          "shop/RedeemVoucher/type": {
+            "tokens": 237,
+            "stop_tokens": 0,
+            "choices": 237,
+            "base_top1": 0.5493303986289834,
+            "base_top1_minus_top2": 0.301744204533251,
+            "base_entropy": 1.1420786961724487,
+            "used_entropy": 1.1420786961724487,
+            "base_normalized_entropy": 0.5890105323972876,
+            "nongreedy": 0.0
+          },
+          "shop/Reroll/type": {
+            "tokens": 56,
+            "stop_tokens": 0,
+            "choices": 56,
+            "base_top1": 0.44059630430170466,
+            "base_top1_minus_top2": 0.0975384943719421,
+            "base_entropy": 1.1411468695316995,
+            "used_entropy": 1.1411468695316995,
+            "base_normalized_entropy": 0.6908065398703148,
+            "nongreedy": 0.0
+          },
+          "shop/SellConsumable/entity": {
+            "tokens": 276,
+            "stop_tokens": 0,
+            "choices": 23,
+            "base_top1": 0.5993473970371744,
+            "base_top1_minus_top2": 0.19869478111681732,
+            "base_entropy": 0.6673818619354911,
+            "used_entropy": 0.6673818619354911,
+            "base_normalized_entropy": 0.9628285025935759,
+            "nongreedy": 0.0
+          },
+          "shop/SellConsumable/type": {
+            "tokens": 276,
+            "stop_tokens": 0,
+            "choices": 276,
+            "base_top1": 0.5603462035457293,
+            "base_top1_minus_top2": 0.27846680252232414,
+            "base_entropy": 1.0302749837654224,
+            "used_entropy": 1.0302749837654224,
+            "base_normalized_entropy": 0.6040862646257094,
+            "nongreedy": 0.0
+          },
+          "shop/SwapJokersLeft/entity": {
+            "tokens": 2389,
+            "stop_tokens": 0,
+            "choices": 2133,
+            "base_top1": 0.4593228306699906,
+            "base_top1_minus_top2": 0.17415116878948578,
+            "base_entropy": 1.1272874689904167,
+            "used_entropy": 1.1272874689904167,
+            "base_normalized_entropy": 0.8690318560590607,
+            "nongreedy": 0.0
+          },
+          "shop/SwapJokersLeft/type": {
+            "tokens": 2389,
+            "stop_tokens": 0,
+            "choices": 2389,
+            "base_top1": 0.7132124914789659,
+            "base_top1_minus_top2": 0.5137393296625685,
+            "base_entropy": 0.7380037844811038,
+            "used_entropy": 0.7380037844811038,
+            "base_normalized_entropy": 0.4919705168053117,
+            "nongreedy": 0.0
+          },
+          "shop/UseConsumable/entity": {
+            "tokens": 347,
+            "stop_tokens": 0,
+            "choices": 45,
+            "base_top1": 0.792921166949802,
+            "base_top1_minus_top2": 0.5858423325750562,
+            "base_entropy": 0.3991677356263002,
+            "used_entropy": 0.3991677356263002,
+            "base_normalized_entropy": 0.5758773126709401,
+            "nongreedy": 0.0
+          },
+          "shop/UseConsumable/type": {
+            "tokens": 347,
+            "stop_tokens": 0,
+            "choices": 347,
+            "base_top1": 0.9346148363107907,
+            "base_top1_minus_top2": 0.8938759752584122,
+            "base_entropy": 0.25871233911903024,
+            "used_entropy": 0.25871233911903024,
+            "base_normalized_entropy": 0.12647274758589458,
+            "nongreedy": 0.0
+          },
+          "shop/entity": {
+            "tokens": 6648,
+            "stop_tokens": 0,
+            "choices": 3943,
+            "base_top1": 0.6121048036260772,
+            "base_top1_minus_top2": 0.36243600589715674,
+            "base_entropy": 0.7863503523859029,
+            "used_entropy": 0.7863503523859029,
+            "base_normalized_entropy": 0.7246533488940613,
+            "nongreedy": 0.0
+          },
+          "shop/type": {
+            "tokens": 8791,
+            "stop_tokens": 0,
+            "choices": 8791,
+            "base_top1": 0.7384128754537079,
+            "base_top1_minus_top2": 0.5587043702931226,
+            "base_entropy": 0.6680642320178476,
+            "used_entropy": 0.6680642320178476,
+            "base_normalized_entropy": 0.4016574478875726,
+            "nongreedy": 0.0
+          },
+          "type": {
+            "tokens": 38686,
+            "stop_tokens": 0,
+            "choices": 38499,
+            "base_top1": 0.5361877000081997,
+            "base_top1_minus_top2": 0.31494294492697517,
+            "base_entropy": 1.1593903391475349,
+            "used_entropy": 1.1593903391475349,
+            "base_normalized_entropy": 0.6027235677584516,
+            "nongreedy": 0.0
+          }
+        },
+        "shop_replacement": {
+          "eligible_sale_opportunities": 1761,
+          "eligible_sale_chosen": 0,
+          "followup_buy_opportunities": 0,
+          "followup_buy_chosen": 0,
+          "full_slot_sales": 0,
+          "replacements": 0,
+          "replacements_with_blind_outcome": 0,
+          "replacement_next_blind_cleared": 0,
+          "pairs": []
+        },
+        "compound_shop_swaps_by_ante": {}
+      },
+      "training": {
+        "steps": 102400,
+        "updates": 50,
+        "cpu_seconds": 1694.96875,
+        "wall_seconds": 1728.4744717000576,
+        "optimizer_steps": 3143,
+        "next_episode": 771,
+        "branches": {
+          "blind": {
+            "samples": 67555,
+            "phase_blind_select_samples": 12726,
+            "phase_selecting_hand_samples": 54829,
+            "optimizer_samples": 132677,
+            "optimizer_minibatches": 3143,
+            "policy_loss": 0.013727031100359381,
+            "value_loss": 0.7777228568476227,
+            "path_entropy": 3.0972721195280606,
+            "approx_kl": 0.006380324627944331,
+            "clip_fraction": 0.07665232105037045,
+            "actor_preclip_grad_norm": 1.0518429005768055,
+            "critic_preclip_grad_norm": 0.8587264239081637
+          },
+          "shop": {
+            "samples": 34845,
+            "phase_round_eval_samples": 7748,
+            "phase_shop_samples": 23294,
+            "phase_pack_opening_samples": 3803,
+            "optimizer_samples": 68475,
+            "optimizer_minibatches": 3143,
+            "policy_loss": -0.03302882882594714,
+            "value_loss": 0.7530571224407455,
+            "path_entropy": 1.1674824857485473,
+            "approx_kl": 0.006552603161911127,
+            "clip_fraction": 0.06855056589996349,
+            "actor_preclip_grad_norm": 0.42948352003596296,
+            "critic_preclip_grad_norm": 0.5843169720422072
+          }
+        },
+        "phase_exploration": {
+          "blind_select": {
+            "samples": 12726,
+            "non_base_greedy_types": 5580,
+            "non_base_greedy_type_rate": 0.43847241867043846,
+            "type_total_variation": 0.004247081381383403,
+            "behavior_path_entropy": 1.352872529740526
+          },
+          "selecting_hand": {
+            "samples": 54829,
+            "non_base_greedy_types": 33191,
+            "non_base_greedy_type_rate": 0.6053548304729249,
+            "type_total_variation": 0.004042425782899475,
+            "behavior_path_entropy": 3.5080917116239143
+          },
+          "round_eval": {
+            "samples": 7748,
+            "non_base_greedy_types": 1751,
+            "non_base_greedy_type_rate": 0.22599380485286524,
+            "type_total_variation": 0.00471986785618671,
+            "behavior_path_entropy": 0.7515476140182583
+          },
+          "shop": {
+            "samples": 23294,
+            "non_base_greedy_types": 8102,
+            "non_base_greedy_type_rate": 0.3478148879539796,
+            "type_total_variation": 0.1175660895474106,
+            "behavior_path_entropy": 1.2465226951421378
+          },
+          "pack_opening": {
+            "samples": 3803,
+            "non_base_greedy_types": 1094,
+            "non_base_greedy_type_rate": 0.28766763081777547,
+            "type_total_variation": 0.0056164204598486015,
+            "behavior_path_entropy": 1.552559116802857
+          }
+        },
+        "shop_purchase_counts": {
+          "Booster": 2820,
+          "Joker": 2673,
+          "Tarot": 1291,
+          "Planet": 1428,
+          "Voucher": 564,
+          "Default": 29,
+          "Enhanced": 1
+        },
+        "compound_shop_swaps_by_ante": {}
+      },
+      "metadata": {
+        "arm": "control",
+        "source_sha256": "7914297ea859444284b28b8bcf2477d74087509914de35534d7efffae1412248",
+        "config": {
+          "num_envs": 8,
+          "rollout_steps": 256,
+          "minibatch_size": 64,
+          "epochs": 2,
+          "learning_rate": 0.0001,
+          "gamma": 1.0,
+          "gae_lambda": 0.995,
+          "clip_range": 0.2,
+          "value_coef": 0.5,
+          "entropy_coef": 0.01,
+          "type_exploration": 0.05,
+          "outside_shop_exploration": 0.01,
+          "shop_type_temperature": 1.5,
+          "max_grad_norm": 0.5,
+          "target_kl": 0.03,
+          "seed": 46001,
+          "deck": "b_red",
+          "stake": 1,
+          "max_steps": 2000,
+          "reward_profile": "progress-ante-weighted",
+          "reward_config": {
+            "step_cost": 0.002,
+            "score_progress": 0.2,
+            "blind_clear": 0.5,
+            "boss_clear": 0.5,
+            "win": 5.0,
+            "loss": 0.0
+          },
+          "investment_only": false,
+          "unfreeze_critic": false,
+          "separate_grad_clip": true,
+          "counterfactual_coef": 0.0,
+          "counterfactual_sampling": "uniform",
+          "information_mode": "public-v2",
+          "track_policy_phases": true,
+          "horizon_coef": 0.0,
+          "semi_markov_shop_credit": true,
+          "track_shop_replacement": true,
+          "replacement_sell_epsilon": 0.0,
+          "replacement_buy_epsilon": 0.0
+        },
+        "model_config": {
+          "embedding_dim": 64,
+          "entity_hidden": 128,
+          "state_hidden": 256,
+          "state_dim": 128,
+          "action_embedding_dim": 32,
+          "score_features": true,
+          "score_jokers": true,
+          "relation_attention": true,
+          "reorder_memory": true,
+          "investment_relations": true,
+          "joker_rules": false,
+          "joker_rule_mode": "v1",
+          "policy_routing": "phase",
+          "horizon_aux": false
+        },
+        "parameters": 956756,
+        "torch": "2.15.0+cpu"
+      },
+      "checkpoint_sha256": "54cdc65f4120b12ffc94fe0620728f3427f50b5477260dc2ba2fa302e51107f0"
+    },
+    "swap": {
+      "summary": {
+        "episodes": 192,
+        "wins": 0,
+        "win_rate": 0.0,
+        "win_rate_ci95_wilson": [
+          0.0,
+          0.019615852811660034
+        ],
+        "mean_ante": 3.8177083333333335,
+        "max_ante": 8,
+        "mean_blinds": 10.078125,
+        "blinds_sem": 0.34927889927949207,
+        "mean_bosses": 2.8697916666666665,
+        "first_blind_clear_rate": 0.96875,
+        "truncated_rate": 0.0,
+        "mean_episode_return": 8.271028206638556,
+        "mean_steps": 178.80208333333334,
+        "total_steps": 34330,
+        "ante_distribution": {
+          "1": 23,
+          "2": 14,
+          "3": 28,
+          "4": 62,
+          "5": 50,
+          "6": 7,
+          "7": 6,
+          "8": 2
+        },
+        "repeated_reorders": 1372,
+        "repeated_reorder_rate": 0.03996504515001457,
+        "one_hand_clears": 1002,
+        "one_hand_clear_rate": 0.517829457364341,
+        "mean_hands_used_on_clear": 1.8325581395348838,
+        "mean_hands_left_on_clear": 2.1984496124031008,
+        "action_counts": {
+          "BuyAndUse": 473,
+          "BuyCard": 944,
+          "CashOut": 1935,
+          "Discard": 7035,
+          "NextRound": 1935,
+          "OpenBooster": 1763,
+          "PickPackCard": 1245,
+          "PlayHand": 4305,
+          "RedeemVoucher": 123,
+          "RerollBoss": 2,
+          "SelectBlind": 2127,
+          "SellConsumable": 257,
+          "SkipPack": 548,
+          "SortHandSuit": 115,
+          "SwapHandLeft": 792,
+          "SwapHandRight": 5320,
+          "SwapJokersLeft": 1750,
+          "SwapJokersRight": 3303,
+          "UseConsumable": 358
+        },
+        "action_fractions": {
+          "BuyAndUse": 0.013778036702592485,
+          "BuyCard": 0.02749781532187591,
+          "CashOut": 0.05636469560151471,
+          "Discard": 0.2049228080396155,
+          "NextRound": 0.05636469560151471,
+          "OpenBooster": 0.051354500436935624,
+          "PickPackCard": 0.03626565685988931,
+          "PlayHand": 0.12540052432274978,
+          "RedeemVoucher": 0.0035828721235071368,
+          "RerollBoss": 5.825808330905913e-05,
+          "SelectBlind": 0.06195747159918439,
+          "SellConsumable": 0.007486163705214099,
+          "SkipPack": 0.0159627148266822,
+          "SortHandSuit": 0.0033498397902709002,
+          "SwapHandLeft": 0.023070200990387417,
+          "SwapHandRight": 0.1549665016020973,
+          "SwapJokersLeft": 0.050975822895426744,
+          "SwapJokersRight": 0.09621322458491116,
+          "UseConsumable": 0.010428196912321585
+        },
+        "elapsed_seconds": 253.4794847999874,
+        "steps_per_sec": 135.43502357632102,
+        "policy_seconds": 174.46166599786375,
+        "environment_seconds": 78.99170960020274,
+        "by_ante": {
+          "1": {
+            "reached": 192,
+            "cleared": 169,
+            "reach_rate": 1.0,
+            "conditional_clear_rate": 0.8802083333333334
+          },
+          "2": {
+            "reached": 169,
+            "cleared": 155,
+            "reach_rate": 0.8802083333333334,
+            "conditional_clear_rate": 0.9171597633136095
+          },
+          "3": {
+            "reached": 155,
+            "cleared": 127,
+            "reach_rate": 0.8072916666666666,
+            "conditional_clear_rate": 0.8193548387096774
+          },
+          "4": {
+            "reached": 127,
+            "cleared": 66,
+            "reach_rate": 0.6614583333333334,
+            "conditional_clear_rate": 0.5196850393700787
+          },
+          "5": {
+            "reached": 66,
+            "cleared": 15,
+            "reach_rate": 0.34375,
+            "conditional_clear_rate": 0.22727272727272727
+          },
+          "6": {
+            "reached": 15,
+            "cleared": 8,
+            "reach_rate": 0.078125,
+            "conditional_clear_rate": 0.5333333333333333
+          },
+          "7": {
+            "reached": 8,
+            "cleared": 2,
+            "reach_rate": 0.041666666666666664,
+            "conditional_clear_rate": 0.25
+          },
+          "8": {
+            "reached": 2,
+            "cleared": 0,
+            "reach_rate": 0.010416666666666666,
+            "conditional_clear_rate": 0.0
+          }
+        },
+        "games_with_repeat": 127,
+        "games_with_repeat_rate": 0.6614583333333334,
+        "purchase_counts": {
+          "BuyCard": 944,
+          "OpenBooster": 1763,
+          "BuyAndUse": 473,
+          "RedeemVoucher": 123
+        },
+        "purchases_per_game": 17.203125,
+        "phase_samples": {
+          "blind_select": 3644,
+          "selecting_hand": 15771,
+          "round_eval": 2019,
+          "shop": 7282,
+          "pack_opening": 5614
+        },
+        "decoding_trace": {
+          "blind_select/RerollBoss/type": {
+            "tokens": 2,
+            "stop_tokens": 0,
+            "choices": 2,
+            "base_top1": 0.3961481600999832,
+            "base_top1_minus_top2": 0.011989012360572815,
+            "base_entropy": 1.2156025171279907,
+            "used_entropy": 1.2156025171279907,
+            "base_normalized_entropy": 0.7165263012208489,
+            "nongreedy": 0.0
+          },
+          "blind_select/SelectBlind/type": {
+            "tokens": 2127,
+            "stop_tokens": 0,
+            "choices": 2127,
+            "base_top1": 0.6734311052566971,
+            "base_top1_minus_top2": 0.471887114325991,
+            "base_entropy": 0.7570155885509824,
+            "used_entropy": 0.7570155885509824,
+            "base_normalized_entropy": 0.4964708181314076,
+            "nongreedy": 0.0
+          },
+          "blind_select/SwapJokersRight/entity": {
+            "tokens": 1515,
+            "stop_tokens": 0,
+            "choices": 1309,
+            "base_top1": 0.3358604287012922,
+            "base_top1_minus_top2": 0.04553321582201877,
+            "base_entropy": 1.253458281342905,
+            "used_entropy": 1.253458281342905,
+            "base_normalized_entropy": 0.9928361201964746,
+            "nongreedy": 0.0
+          },
+          "blind_select/SwapJokersRight/type": {
+            "tokens": 1515,
+            "stop_tokens": 0,
+            "choices": 1515,
+            "base_top1": 0.491086348468321,
+            "base_top1_minus_top2": 0.15512749820259145,
+            "base_entropy": 1.0148826464568035,
+            "used_entropy": 1.0148826464568035,
+            "base_normalized_entropy": 0.6652532951775274,
+            "nongreedy": 0.0
+          },
+          "blind_select/entity": {
+            "tokens": 1515,
+            "stop_tokens": 0,
+            "choices": 1309,
+            "base_top1": 0.3358604287012922,
+            "base_top1_minus_top2": 0.04553321582201877,
+            "base_entropy": 1.253458281342905,
+            "used_entropy": 1.253458281342905,
+            "base_normalized_entropy": 0.9928361201964746,
+            "nongreedy": 0.0
+          },
+          "blind_select/type": {
+            "tokens": 3644,
+            "stop_tokens": 0,
+            "choices": 3644,
+            "base_top1": 0.597468736314682,
+            "base_top1_minus_top2": 0.33994128155132547,
+            "base_entropy": 0.8644760074819575,
+            "used_entropy": 0.8644760074819575,
+            "base_normalized_entropy": 0.5667632340729689,
+            "nongreedy": 0.0
+          },
+          "card": {
+            "tokens": 47922,
+            "stop_tokens": 11494,
+            "choices": 37008,
+            "base_top1": 0.6583226219484388,
+            "base_top1_minus_top2": 0.4868624509864644,
+            "base_entropy": 0.8313043234181821,
+            "used_entropy": 0.8313043234181821,
+            "base_normalized_entropy": 0.49621266906899697,
+            "nongreedy": 0.0
+          },
+          "entity": {
+            "tokens": 16328,
+            "stop_tokens": 0,
+            "choices": 13400,
+            "base_top1": 0.37189754450610324,
+            "base_top1_minus_top2": 0.16269907947073678,
+            "base_entropy": 1.3756165778403573,
+            "used_entropy": 1.3756165778403573,
+            "base_normalized_entropy": 0.884544324463133,
+            "nongreedy": 0.0
+          },
+          "pack_opening/PickPackCard/card": {
+            "tokens": 177,
+            "stop_tokens": 67,
+            "choices": 110,
+            "base_top1": 0.3914997854016044,
+            "base_top1_minus_top2": 0.16244884675199336,
+            "base_entropy": 1.4965244527567516,
+            "used_entropy": 1.4965244527567516,
+            "base_normalized_entropy": 0.8031385940902304,
+            "nongreedy": 0.0
+          },
+          "pack_opening/PickPackCard/entity": {
+            "tokens": 1245,
+            "stop_tokens": 0,
+            "choices": 1242,
+            "base_top1": 0.7867492972940638,
+            "base_top1_minus_top2": 0.6370649066980142,
+            "base_entropy": 0.5108713797564247,
+            "used_entropy": 0.5108713797564247,
+            "base_normalized_entropy": 0.4516501799762192,
+            "nongreedy": 0.0
+          },
+          "pack_opening/PickPackCard/type": {
+            "tokens": 1245,
+            "stop_tokens": 0,
+            "choices": 1245,
+            "base_top1": 0.6751120606100703,
+            "base_top1_minus_top2": 0.4892248146624929,
+            "base_entropy": 0.8141103851958645,
+            "used_entropy": 0.8141103851958645,
+            "base_normalized_entropy": 0.5225520898113039,
+            "nongreedy": 0.0
+          },
+          "pack_opening/SellConsumable/entity": {
+            "tokens": 11,
+            "stop_tokens": 0,
+            "choices": 1,
+            "base_top1": 0.6981656551361084,
+            "base_top1_minus_top2": 0.39633122086524963,
+            "base_entropy": 0.6124106049537659,
+            "used_entropy": 0.6124106049537659,
+            "base_normalized_entropy": 0.883521742754608,
+            "nongreedy": 0.0
+          },
+          "pack_opening/SellConsumable/type": {
+            "tokens": 11,
+            "stop_tokens": 0,
+            "choices": 11,
+            "base_top1": 0.47072735970670526,
+            "base_top1_minus_top2": 0.20917447859590704,
+            "base_entropy": 1.2266575639898127,
+            "used_entropy": 1.2266575639898127,
+            "base_normalized_entropy": 0.7017545240037999,
+            "nongreedy": 0.0
+          },
+          "pack_opening/SkipPack/type": {
+            "tokens": 548,
+            "stop_tokens": 0,
+            "choices": 548,
+            "base_top1": 0.56699011420464,
+            "base_top1_minus_top2": 0.25410763272186265,
+            "base_entropy": 0.9238147269390578,
+            "used_entropy": 0.9238147269390578,
+            "base_normalized_entropy": 0.6020466338390307,
+            "nongreedy": 0.0
+          },
+          "pack_opening/SwapHandRight/entity": {
+            "tokens": 3726,
+            "stop_tokens": 0,
+            "choices": 3726,
+            "base_top1": 0.20457738791494937,
+            "base_top1_minus_top2": 0.031715703757216836,
+            "base_entropy": 1.9042561515261907,
+            "used_entropy": 1.9042561515261907,
+            "base_normalized_entropy": 0.9842031561115168,
+            "nongreedy": 0.0
+          },
+          "pack_opening/SwapHandRight/type": {
+            "tokens": 3726,
+            "stop_tokens": 0,
+            "choices": 3726,
+            "base_top1": 0.4765135373438294,
+            "base_top1_minus_top2": 0.20030299811291555,
+            "base_entropy": 1.2479608126676538,
+            "used_entropy": 1.2479608126676538,
+            "base_normalized_entropy": 0.6534494803139245,
+            "nongreedy": 0.0
+          },
+          "pack_opening/SwapJokersLeft/entity": {
+            "tokens": 49,
+            "stop_tokens": 0,
+            "choices": 41,
+            "base_top1": 0.3725096568828676,
+            "base_top1_minus_top2": 0.07688138143318456,
+            "base_entropy": 1.2218997362183361,
+            "used_entropy": 1.2218997362183361,
+            "base_normalized_entropy": 0.9751176435415859,
+            "nongreedy": 0.0
+          },
+          "pack_opening/SwapJokersLeft/type": {
+            "tokens": 49,
+            "stop_tokens": 0,
+            "choices": 49,
+            "base_top1": 0.5251152971569373,
+            "base_top1_minus_top2": 0.22466277893708678,
+            "base_entropy": 0.9992970082224631,
+            "used_entropy": 0.9992970082224631,
+            "base_normalized_entropy": 0.6821813755958507,
+            "nongreedy": 0.0
+          },
+          "pack_opening/UseConsumable/card": {
+            "tokens": 87,
+            "stop_tokens": 30,
+            "choices": 57,
+            "base_top1": 0.35863812084783586,
+            "base_top1_minus_top2": 0.1271908615241971,
+            "base_entropy": 1.5318759983046013,
+            "used_entropy": 1.5318759983046013,
+            "base_normalized_entropy": 0.8866278114003826,
+            "nongreedy": 0.0
+          },
+          "pack_opening/UseConsumable/entity": {
+            "tokens": 35,
+            "stop_tokens": 0,
+            "choices": 2,
+            "base_top1": 0.8293357789516449,
+            "base_top1_minus_top2": 0.658671572804451,
+            "base_entropy": 0.38656627386808395,
+            "used_entropy": 0.38656627386808395,
+            "base_normalized_entropy": 0.5576972462844096,
+            "nongreedy": 0.0
+          },
+          "pack_opening/UseConsumable/type": {
+            "tokens": 35,
+            "stop_tokens": 0,
+            "choices": 35,
+            "base_top1": 0.7367478004523687,
+            "base_top1_minus_top2": 0.5870554174695696,
+            "base_entropy": 0.8992518288748604,
+            "used_entropy": 0.8992518288748604,
+            "base_normalized_entropy": 0.4111641437628965,
+            "nongreedy": 0.0
+          },
+          "pack_opening/card": {
+            "tokens": 264,
+            "stop_tokens": 97,
+            "choices": 167,
+            "base_top1": 0.3802835286377433,
+            "base_top1_minus_top2": 0.15041468412933234,
+            "base_entropy": 1.5085905491413472,
+            "used_entropy": 1.5085905491413472,
+            "base_normalized_entropy": 0.8316349137709407,
+            "nongreedy": 0.0
+          },
+          "pack_opening/entity": {
+            "tokens": 5066,
+            "stop_tokens": 0,
+            "choices": 5012,
+            "base_top1": 0.35056418750111046,
+            "base_top1_minus_top2": 0.18241682707972035,
+            "base_entropy": 1.5525227666763184,
+            "used_entropy": 1.5525227666763184,
+            "base_normalized_entropy": 0.8519691186796696,
+            "nongreedy": 0.0
+          },
+          "pack_opening/type": {
+            "tokens": 5614,
+            "stop_tokens": 0,
+            "choices": 5614,
+            "base_top1": 0.5314231139508524,
+            "base_top1_minus_top2": 0.2722695374063083,
+            "base_entropy": 1.1157200727731638,
+            "used_entropy": 1.1157200727731638,
+            "base_normalized_entropy": 0.6182380838989088,
+            "nongreedy": 0.0
+          },
+          "round_eval/CashOut/type": {
+            "tokens": 1935,
+            "stop_tokens": 0,
+            "choices": 1749,
+            "base_top1": 0.6362595665857,
+            "base_top1_minus_top2": 0.410962359778468,
+            "base_entropy": 0.8332208039290998,
+            "used_entropy": 0.8332208039290998,
+            "base_normalized_entropy": 0.6009739481316911,
+            "nongreedy": 0.0
+          },
+          "round_eval/SellConsumable/entity": {
+            "tokens": 6,
+            "stop_tokens": 0,
+            "choices": 0
+          },
+          "round_eval/SellConsumable/type": {
+            "tokens": 6,
+            "stop_tokens": 0,
+            "choices": 6,
+            "base_top1": 0.48984810213247937,
+            "base_top1_minus_top2": 0.20925221343835196,
+            "base_entropy": 1.1431219379107158,
+            "used_entropy": 1.1431219379107158,
+            "base_normalized_entropy": 0.7102615944854113,
+            "nongreedy": 0.0
+          },
+          "round_eval/SwapJokersLeft/entity": {
+            "tokens": 60,
+            "stop_tokens": 0,
+            "choices": 34,
+            "base_top1": 0.4427548094707377,
+            "base_top1_minus_top2": 0.09887000129503362,
+            "base_entropy": 1.0280037627500647,
+            "used_entropy": 1.0280037627500647,
+            "base_normalized_entropy": 0.9759707735734092,
+            "nongreedy": 0.0
+          },
+          "round_eval/SwapJokersLeft/type": {
+            "tokens": 60,
+            "stop_tokens": 0,
+            "choices": 60,
+            "base_top1": 0.450306565562884,
+            "base_top1_minus_top2": 0.13825025657812753,
+            "base_entropy": 1.0532873372236888,
+            "used_entropy": 1.0532873372236888,
+            "base_normalized_entropy": 0.7597862090218787,
+            "nongreedy": 0.0
+          },
+          "round_eval/UseConsumable/entity": {
+            "tokens": 18,
+            "stop_tokens": 0,
+            "choices": 2,
+            "base_top1": 0.8521113395690918,
+            "base_top1_minus_top2": 0.7042227238416672,
+            "base_entropy": 0.36783506721258163,
+            "used_entropy": 0.36783506721258163,
+            "base_normalized_entropy": 0.5306738273326501,
+            "nongreedy": 0.0
+          },
+          "round_eval/UseConsumable/type": {
+            "tokens": 18,
+            "stop_tokens": 0,
+            "choices": 18,
+            "base_top1": 0.9321905109617445,
+            "base_top1_minus_top2": 0.902231795920266,
+            "base_entropy": 0.3212193051973979,
+            "used_entropy": 0.3212193051973979,
+            "base_normalized_entropy": 0.17984318772218277,
+            "nongreedy": 0.0
+          },
+          "round_eval/entity": {
+            "tokens": 84,
+            "stop_tokens": 0,
+            "choices": 36,
+            "base_top1": 0.46549683892064625,
+            "base_top1_minus_top2": 0.13250070810317993,
+            "base_entropy": 0.9913277241090933,
+            "used_entropy": 0.9913277241090933,
+            "base_normalized_entropy": 0.9512320543378117,
+            "nongreedy": 0.0
+          },
+          "round_eval/type": {
+            "tokens": 2019,
+            "stop_tokens": 0,
+            "choices": 1833,
+            "base_top1": 0.6325995055658857,
+            "base_top1_minus_top2": 0.40619960079346595,
+            "base_entropy": 0.8364108594797787,
+            "used_entropy": 0.8364108594797787,
+            "base_normalized_entropy": 0.6023946288977373,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/Discard/card": {
+            "tokens": 24110,
+            "stop_tokens": 7035,
+            "choices": 17301,
+            "base_top1": 0.5734007671142953,
+            "base_top1_minus_top2": 0.3684115781122622,
+            "base_entropy": 1.0739314527061128,
+            "used_entropy": 1.0739314527061128,
+            "base_normalized_entropy": 0.6379447654306881,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/Discard/type": {
+            "tokens": 7035,
+            "stop_tokens": 0,
+            "choices": 7035,
+            "base_top1": 0.3638689604077512,
+            "base_top1_minus_top2": 0.15366623478954197,
+            "base_entropy": 1.6308986917063966,
+            "used_entropy": 1.6308986917063966,
+            "base_normalized_entropy": 0.7596309489171876,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/PlayHand/card": {
+            "tokens": 23389,
+            "stop_tokens": 4305,
+            "choices": 19439,
+            "base_top1": 0.7376497205927683,
+            "base_top1_minus_top2": 0.5968037833041373,
+            "base_entropy": 0.6060625864734875,
+            "used_entropy": 0.6060625864734875,
+            "base_normalized_entropy": 0.36533499756751364,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/PlayHand/type": {
+            "tokens": 4305,
+            "stop_tokens": 0,
+            "choices": 4305,
+            "base_top1": 0.409688867419162,
+            "base_top1_minus_top2": 0.20044524116175516,
+            "base_entropy": 1.5052202178000578,
+            "used_entropy": 1.5052202178000578,
+            "base_normalized_entropy": 0.7437448075627245,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/SortHandSuit/type": {
+            "tokens": 115,
+            "stop_tokens": 0,
+            "choices": 115,
+            "base_top1": 0.26603441989940146,
+            "base_top1_minus_top2": 0.0513001772372619,
+            "base_entropy": 1.698200819803321,
+            "used_entropy": 1.698200819803321,
+            "base_normalized_entropy": 0.824464519715081,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/SwapHandLeft/entity": {
+            "tokens": 792,
+            "stop_tokens": 0,
+            "choices": 792,
+            "base_top1": 0.15524470275550178,
+            "base_top1_minus_top2": 0.007084940212092015,
+            "base_entropy": 1.9425810208224288,
+            "used_entropy": 1.9425810208224288,
+            "base_normalized_entropy": 0.9992883004346466,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/SwapHandLeft/type": {
+            "tokens": 792,
+            "stop_tokens": 0,
+            "choices": 792,
+            "base_top1": 0.3556364943094627,
+            "base_top1_minus_top2": 0.104209715312328,
+            "base_entropy": 1.582057485074708,
+            "used_entropy": 1.582057485074708,
+            "base_normalized_entropy": 0.7559279440914828,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/SwapHandRight/entity": {
+            "tokens": 1594,
+            "stop_tokens": 0,
+            "choices": 1594,
+            "base_top1": 0.16014505593734824,
+            "base_top1_minus_top2": 0.0063807570388356,
+            "base_entropy": 1.9412501170913428,
+            "used_entropy": 1.9412501170913428,
+            "base_normalized_entropy": 0.9981589307381171,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/SwapHandRight/type": {
+            "tokens": 1594,
+            "stop_tokens": 0,
+            "choices": 1594,
+            "base_top1": 0.30487799489288736,
+            "base_top1_minus_top2": 0.05965954568260437,
+            "base_entropy": 1.6330440926133016,
+            "used_entropy": 1.6330440926133016,
+            "base_normalized_entropy": 0.7935446928463082,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/SwapJokersLeft/entity": {
+            "tokens": 108,
+            "stop_tokens": 0,
+            "choices": 40,
+            "base_top1": 0.40880877152085304,
+            "base_top1_minus_top2": 0.10087131485342979,
+            "base_entropy": 1.1416020572185517,
+            "used_entropy": 1.1416020572185517,
+            "base_normalized_entropy": 0.9775029527352931,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/SwapJokersLeft/type": {
+            "tokens": 108,
+            "stop_tokens": 0,
+            "choices": 108,
+            "base_top1": 0.21057335011385106,
+            "base_top1_minus_top2": 0.028941487548527895,
+            "base_entropy": 1.9308116689876273,
+            "used_entropy": 1.9308116689876273,
+            "base_normalized_entropy": 0.881264753674074,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/SwapJokersRight/entity": {
+            "tokens": 1743,
+            "stop_tokens": 0,
+            "choices": 1458,
+            "base_top1": 0.34215161780761594,
+            "base_top1_minus_top2": 0.043469704840899494,
+            "base_entropy": 1.2276677723529408,
+            "used_entropy": 1.2276677723529408,
+            "base_normalized_entropy": 0.9935363580219917,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/SwapJokersRight/type": {
+            "tokens": 1743,
+            "stop_tokens": 0,
+            "choices": 1743,
+            "base_top1": 0.2898133463358236,
+            "base_top1_minus_top2": 0.05259789584596747,
+            "base_entropy": 1.7482830920030656,
+            "used_entropy": 1.7482830920030656,
+            "base_normalized_entropy": 0.8284863381171995,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/UseConsumable/card": {
+            "tokens": 159,
+            "stop_tokens": 57,
+            "choices": 101,
+            "base_top1": 0.3971945875056899,
+            "base_top1_minus_top2": 0.17355324047626836,
+            "base_entropy": 1.5013574022467773,
+            "used_entropy": 1.5013574022467773,
+            "base_normalized_entropy": 0.8527328898473583,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/UseConsumable/entity": {
+            "tokens": 79,
+            "stop_tokens": 0,
+            "choices": 10,
+            "base_top1": 0.6645458817481995,
+            "base_top1_minus_top2": 0.3290917664766312,
+            "base_entropy": 0.5823868602514267,
+            "used_entropy": 0.5823868602514267,
+            "base_normalized_entropy": 0.840206635163627,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/UseConsumable/type": {
+            "tokens": 79,
+            "stop_tokens": 0,
+            "choices": 79,
+            "base_top1": 0.527363002677507,
+            "base_top1_minus_top2": 0.40529028505464143,
+            "base_entropy": 1.536266504209253,
+            "used_entropy": 1.536266504209253,
+            "base_normalized_entropy": 0.6521483972787425,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/card": {
+            "tokens": 47658,
+            "stop_tokens": 11397,
+            "choices": 36841,
+            "base_top1": 0.6595829712490248,
+            "base_top1_minus_top2": 0.4883875664031236,
+            "base_entropy": 0.8282341896081398,
+            "used_entropy": 0.8282341896081398,
+            "base_normalized_entropy": 0.494692202337225,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/entity": {
+            "tokens": 4316,
+            "stop_tokens": 0,
+            "choices": 3894,
+            "base_top1": 0.23114532413670022,
+            "base_top1_minus_top2": 0.02221027202999892,
+            "base_entropy": 1.6626359574003102,
+            "used_entropy": 1.6626359574003102,
+            "base_normalized_entropy": 0.9960400267072184,
+            "nongreedy": 0.0
+          },
+          "selecting_hand/type": {
+            "tokens": 15771,
+            "stop_tokens": 0,
+            "choices": 15771,
+            "base_top1": 0.3608718887854904,
+            "base_top1_minus_top2": 0.1429402955619544,
+            "base_entropy": 1.6094001891643164,
+            "used_entropy": 1.6094001891643164,
+            "base_normalized_entropy": 0.7669134308664457,
+            "nongreedy": 0.0
+          },
+          "shop/BuyAndUse/entity": {
+            "tokens": 473,
+            "stop_tokens": 0,
+            "choices": 56,
+            "base_top1": 0.7565915286540985,
+            "base_top1_minus_top2": 0.5131830514541694,
+            "base_entropy": 0.4988882528351886,
+            "used_entropy": 0.4988882528351886,
+            "base_normalized_entropy": 0.7197436083230858,
+            "nongreedy": 0.0
+          },
+          "shop/BuyAndUse/type": {
+            "tokens": 473,
+            "stop_tokens": 0,
+            "choices": 473,
+            "base_top1": 0.6848281631384037,
+            "base_top1_minus_top2": 0.4685354837655517,
+            "base_entropy": 0.8467807897994685,
+            "used_entropy": 0.8467807897994685,
+            "base_normalized_entropy": 0.4148799667800735,
+            "nongreedy": 0.0
+          },
+          "shop/BuyCard/entity": {
+            "tokens": 944,
+            "stop_tokens": 0,
+            "choices": 498,
+            "base_top1": 0.9135652021112213,
+            "base_top1_minus_top2": 0.8279230474348528,
+            "base_entropy": 0.19180059271978547,
+            "used_entropy": 0.19180059271978547,
+            "base_normalized_entropy": 0.2721742280055264,
+            "nongreedy": 0.0
+          },
+          "shop/BuyCard/type": {
+            "tokens": 944,
+            "stop_tokens": 0,
+            "choices": 944,
+            "base_top1": 0.8346476348401126,
+            "base_top1_minus_top2": 0.7221686223016704,
+            "base_entropy": 0.4390424523219187,
+            "used_entropy": 0.4390424523219187,
+            "base_normalized_entropy": 0.2324029813651259,
+            "nongreedy": 0.0
+          },
+          "shop/JokerSwap/swap_type": {
+            "tokens": 3092,
+            "stop_tokens": 0,
+            "choices": 3092,
+            "base_top1": 0.9338607450159216,
+            "base_top1_minus_top2": 0.8677214899161809,
+            "base_entropy": 0.24324977453822152,
+            "used_entropy": 0.24324977453822152,
+            "base_normalized_entropy": 0.35093524342365084,
+            "nongreedy": 0.0
+          },
+          "shop/NextRound/type": {
+            "tokens": 1935,
+            "stop_tokens": 0,
+            "choices": 1935,
+            "base_top1": 0.7735551955934027,
+            "base_top1_minus_top2": 0.6324916030547415,
+            "base_entropy": 0.5538672611108304,
+            "used_entropy": 0.5538672611108304,
+            "base_normalized_entropy": 0.3767954543309386,
+            "nongreedy": 0.0
+          },
+          "shop/OpenBooster/entity": {
+            "tokens": 1763,
+            "stop_tokens": 0,
+            "choices": 1113,
+            "base_top1": 0.742331381863768,
+            "base_top1_minus_top2": 0.48466276506636446,
+            "base_entropy": 0.4782623916952047,
+            "used_entropy": 0.4782623916952047,
+            "base_normalized_entropy": 0.689986780742367,
+            "nongreedy": 0.0
+          },
+          "shop/OpenBooster/type": {
+            "tokens": 1763,
+            "stop_tokens": 0,
+            "choices": 1763,
+            "base_top1": 0.7047352103671768,
+            "base_top1_minus_top2": 0.5388398494527074,
+            "base_entropy": 0.820717864346428,
+            "used_entropy": 0.820717864346428,
+            "base_normalized_entropy": 0.441929974159871,
+            "nongreedy": 0.0
+          },
+          "shop/RedeemVoucher/entity": {
+            "tokens": 123,
+            "stop_tokens": 0,
+            "choices": 0
+          },
+          "shop/RedeemVoucher/type": {
+            "tokens": 123,
+            "stop_tokens": 0,
+            "choices": 123,
+            "base_top1": 0.47878314639494673,
+            "base_top1_minus_top2": 0.19851738420443807,
+            "base_entropy": 1.225496934681404,
+            "used_entropy": 1.225496934681404,
+            "base_normalized_entropy": 0.6459877576115187,
+            "nongreedy": 0.0
+          },
+          "shop/SellConsumable/entity": {
+            "tokens": 240,
+            "stop_tokens": 0,
+            "choices": 19,
+            "base_top1": 0.6054122604821858,
+            "base_top1_minus_top2": 0.21082453194417453,
+            "base_entropy": 0.6426101624965668,
+            "used_entropy": 0.6426101624965668,
+            "base_normalized_entropy": 0.9270904946586481,
+            "nongreedy": 0.0
+          },
+          "shop/SellConsumable/type": {
+            "tokens": 240,
+            "stop_tokens": 0,
+            "choices": 240,
+            "base_top1": 0.5600292486449082,
+            "base_top1_minus_top2": 0.34267431031912565,
+            "base_entropy": 1.0910251672690114,
+            "used_entropy": 1.0910251672690114,
+            "base_normalized_entropy": 0.645007084717631,
+            "nongreedy": 0.0
+          },
+          "shop/SwapJokersLeft/entity": {
+            "tokens": 1533,
+            "stop_tokens": 0,
+            "choices": 1399,
+            "base_top1": 0.35260136929301383,
+            "base_top1_minus_top2": 0.0743757994090599,
+            "base_entropy": 1.2776634829482323,
+            "used_entropy": 1.2776634829482323,
+            "base_normalized_entropy": 0.9730147941792759,
+            "nongreedy": 0.0
+          },
+          "shop/SwapJokersLeft/type": {
+            "tokens": 1533,
+            "stop_tokens": 0,
+            "choices": 1533,
+            "base_top1": 0.5401785412568791,
+            "base_top1_minus_top2": 0.2621818975401485,
+            "base_entropy": 0.9764131600667819,
+            "used_entropy": 0.9764131600667819,
+            "base_normalized_entropy": 0.6540422519123632,
+            "nongreedy": 0.0
+          },
+          "shop/SwapJokersRight/entity": {
+            "tokens": 45,
+            "stop_tokens": 0,
+            "choices": 36,
+            "base_top1": 0.4765242826607492,
+            "base_top1_minus_top2": 0.15655565758546194,
+            "base_entropy": 1.016192740864224,
+            "used_entropy": 1.016192740864224,
+            "base_normalized_entropy": 0.9548506302935978,
+            "nongreedy": 0.0
+          },
+          "shop/SwapJokersRight/type": {
+            "tokens": 45,
+            "stop_tokens": 0,
+            "choices": 45,
+            "base_top1": 0.3851762705379062,
+            "base_top1_minus_top2": 0.04182808465427822,
+            "base_entropy": 1.0974840137693618,
+            "used_entropy": 1.0974840137693618,
+            "base_normalized_entropy": 0.778759347591907,
+            "nongreedy": 0.0
+          },
+          "shop/UseConsumable/entity": {
+            "tokens": 226,
+            "stop_tokens": 0,
+            "choices": 28,
+            "base_top1": 0.8726379296609333,
+            "base_top1_minus_top2": 0.745275861450604,
+            "base_entropy": 0.33016808297751205,
+            "used_entropy": 0.33016808297751205,
+            "base_normalized_entropy": 0.4763318559714725,
+            "nongreedy": 0.0
+          },
+          "shop/UseConsumable/type": {
+            "tokens": 226,
+            "stop_tokens": 0,
+            "choices": 226,
+            "base_top1": 0.9125244641198521,
+            "base_top1_minus_top2": 0.8582531712223999,
+            "base_entropy": 0.3171956528851812,
+            "used_entropy": 0.3171956528851812,
+            "base_normalized_entropy": 0.15472436679977408,
+            "nongreedy": 0.0
+          },
+          "shop/entity": {
+            "tokens": 5347,
+            "stop_tokens": 0,
+            "choices": 3149,
+            "base_top1": 0.5938140073251104,
+            "base_top1_minus_top2": 0.35409168729652635,
+            "base_entropy": 0.7942994379220326,
+            "used_entropy": 0.7942994379220326,
+            "base_normalized_entropy": 0.752739925592948,
+            "nongreedy": 0.0
+          },
+          "shop/swap_type": {
+            "tokens": 3092,
+            "stop_tokens": 0,
+            "choices": 3092,
+            "base_top1": 0.9338607450159216,
+            "base_top1_minus_top2": 0.8677214899161809,
+            "base_entropy": 0.24324977453822152,
+            "used_entropy": 0.24324977453822152,
+            "base_normalized_entropy": 0.35093524342365084,
+            "nongreedy": 0.0
+          },
+          "shop/type": {
+            "tokens": 7282,
+            "stop_tokens": 0,
+            "choices": 7282,
+            "base_top1": 0.6998164074838702,
+            "base_top1_minus_top2": 0.5193109272093408,
+            "base_entropy": 0.736629863955462,
+            "used_entropy": 0.736629863955462,
+            "base_normalized_entropy": 0.4436645470349302,
+            "nongreedy": 0.0
+          },
+          "swap_type": {
+            "tokens": 3092,
+            "stop_tokens": 0,
+            "choices": 3092,
+            "base_top1": 0.9338607450159216,
+            "base_top1_minus_top2": 0.8677214899161809,
+            "base_entropy": 0.24324977453822152,
+            "used_entropy": 0.24324977453822152,
+            "base_normalized_entropy": 0.35093524342365084,
+            "nongreedy": 0.0
+          },
+          "type": {
+            "tokens": 34330,
+            "stop_tokens": 0,
+            "choices": 34144,
+            "base_top1": 0.5010401232394145,
+            "base_top1_minus_top2": 0.27963228252320965,
+            "base_entropy": 1.2210910619105355,
+            "used_entropy": 1.2210910619105355,
+            "base_normalized_entropy": 0.6433347039726783,
+            "nongreedy": 0.0
+          }
+        },
+        "shop_replacement": {
+          "eligible_sale_opportunities": 1612,
+          "eligible_sale_chosen": 0,
+          "followup_buy_opportunities": 0,
+          "followup_buy_chosen": 0,
+          "full_slot_sales": 0,
+          "replacements": 0,
+          "replacements_with_blind_outcome": 0,
+          "replacement_next_blind_cleared": 0,
+          "pairs": []
+        },
+        "compound_shop_swaps_by_ante": {
+          "2": {
+            "opportunities": 281,
+            "chosen": 0,
+            "completed": 0
+          },
+          "3": {
+            "opportunities": 1051,
+            "chosen": 0,
+            "completed": 0
+          },
+          "4": {
+            "opportunities": 1120,
+            "chosen": 0,
+            "completed": 0
+          },
+          "5": {
+            "opportunities": 492,
+            "chosen": 0,
+            "completed": 0
+          },
+          "6": {
+            "opportunities": 95,
+            "chosen": 0,
+            "completed": 0
+          },
+          "7": {
+            "opportunities": 47,
+            "chosen": 0,
+            "completed": 0
+          },
+          "8": {
+            "opportunities": 6,
+            "chosen": 0,
+            "completed": 0
+          }
+        }
+      },
+      "training": {
+        "steps": 102400,
+        "updates": 50,
+        "cpu_seconds": 1732.859375,
+        "wall_seconds": 1767.8013507000578,
+        "optimizer_steps": 3122,
+        "next_episode": 792,
+        "branches": {
+          "blind": {
+            "samples": 67163,
+            "phase_blind_select_samples": 12963,
+            "phase_selecting_hand_samples": 54200,
+            "optimizer_samples": 130922,
+            "optimizer_minibatches": 3122,
+            "policy_loss": 0.010872684639846461,
+            "value_loss": 0.7945218730083197,
+            "path_entropy": 3.1051098539503608,
+            "approx_kl": 0.006606913699168995,
+            "clip_fraction": 0.07729029498480011,
+            "actor_preclip_grad_norm": 1.0440218344111232,
+            "critic_preclip_grad_norm": 0.8628539877999181
+          },
+          "shop": {
+            "samples": 35237,
+            "phase_round_eval_samples": 7772,
+            "phase_shop_samples": 22424,
+            "phase_pack_opening_samples": 5041,
+            "optimizer_samples": 67940,
+            "optimizer_minibatches": 3122,
+            "policy_loss": -0.02630524647487659,
+            "value_loss": 0.7399181699771231,
+            "path_entropy": 1.2978462027633124,
+            "approx_kl": 0.007869404953894031,
+            "clip_fraction": 0.08082131292316751,
+            "actor_preclip_grad_norm": 0.4335951928638786,
+            "critic_preclip_grad_norm": 0.5794004108064702
+          }
+        },
+        "phase_exploration": {
+          "blind_select": {
+            "samples": 12963,
+            "non_base_greedy_types": 5835,
+            "non_base_greedy_type_rate": 0.4501272853506133,
+            "type_total_variation": 0.004321842534408809,
+            "behavior_path_entropy": 1.3348192199130677
+          },
+          "selecting_hand": {
+            "samples": 54200,
+            "non_base_greedy_types": 32107,
+            "non_base_greedy_type_rate": 0.592380073800738,
+            "type_total_variation": 0.004031096209436431,
+            "behavior_path_entropy": 3.5282335414559447
+          },
+          "round_eval": {
+            "samples": 7772,
+            "non_base_greedy_types": 1860,
+            "non_base_greedy_type_rate": 0.2393206381883685,
+            "type_total_variation": 0.004397202418552452,
+            "behavior_path_entropy": 0.808592796549527
+          },
+          "shop": {
+            "samples": 22424,
+            "non_base_greedy_types": 8165,
+            "non_base_greedy_type_rate": 0.3641188012843382,
+            "type_total_variation": 0.11279175108572939,
+            "behavior_path_entropy": 1.330687211441023
+          },
+          "pack_opening": {
+            "samples": 5041,
+            "non_base_greedy_types": 1736,
+            "non_base_greedy_type_rate": 0.34437611585002975,
+            "type_total_variation": 0.005153381383985775,
+            "behavior_path_entropy": 1.7654114677590158
+          }
+        },
+        "shop_purchase_counts": {
+          "Booster": 3401,
+          "Joker": 3010,
+          "Tarot": 1007,
+          "Planet": 1260,
+          "Voucher": 524,
+          "Default": 21
+        },
+        "compound_shop_swaps_by_ante": {
+          "1": {
+            "opportunities": 13,
+            "chosen": 0,
+            "completed": 0
+          },
+          "2": {
+            "opportunities": 883,
+            "chosen": 85,
+            "completed": 85
+          },
+          "3": {
+            "opportunities": 2683,
+            "chosen": 202,
+            "completed": 202
+          },
+          "4": {
+            "opportunities": 2048,
+            "chosen": 154,
+            "completed": 154
+          },
+          "5": {
+            "opportunities": 588,
+            "chosen": 43,
+            "completed": 43
+          },
+          "6": {
+            "opportunities": 83,
+            "chosen": 5,
+            "completed": 5
+          },
+          "7": {
+            "opportunities": 14,
+            "chosen": 0,
+            "completed": 0
+          },
+          "8": {
+            "opportunities": 6,
+            "chosen": 0,
+            "completed": 0
+          }
+        }
+      },
+      "metadata": {
+        "arm": "swap",
+        "source_sha256": "7914297ea859444284b28b8bcf2477d74087509914de35534d7efffae1412248",
+        "config": {
+          "num_envs": 8,
+          "rollout_steps": 256,
+          "minibatch_size": 64,
+          "epochs": 2,
+          "learning_rate": 0.0001,
+          "gamma": 1.0,
+          "gae_lambda": 0.995,
+          "clip_range": 0.2,
+          "value_coef": 0.5,
+          "entropy_coef": 0.01,
+          "type_exploration": 0.05,
+          "outside_shop_exploration": 0.01,
+          "shop_type_temperature": 1.5,
+          "max_grad_norm": 0.5,
+          "target_kl": 0.03,
+          "seed": 46001,
+          "deck": "b_red",
+          "stake": 1,
+          "max_steps": 2000,
+          "reward_profile": "progress-ante-weighted",
+          "reward_config": {
+            "step_cost": 0.002,
+            "score_progress": 0.2,
+            "blind_clear": 0.5,
+            "boss_clear": 0.5,
+            "win": 5.0,
+            "loss": 0.0
+          },
+          "investment_only": false,
+          "unfreeze_critic": false,
+          "separate_grad_clip": true,
+          "counterfactual_coef": 0.0,
+          "counterfactual_sampling": "uniform",
+          "information_mode": "public-v2",
+          "track_policy_phases": true,
+          "horizon_coef": 0.0,
+          "semi_markov_shop_credit": true,
+          "track_shop_replacement": true,
+          "replacement_sell_epsilon": 0.0,
+          "replacement_buy_epsilon": 0.0
+        },
+        "model_config": {
+          "embedding_dim": 64,
+          "entity_hidden": 128,
+          "state_hidden": 256,
+          "state_dim": 128,
+          "action_embedding_dim": 32,
+          "score_features": true,
+          "score_jokers": true,
+          "relation_attention": true,
+          "reorder_memory": true,
+          "investment_relations": true,
+          "joker_rules": false,
+          "joker_rule_mode": "v1",
+          "policy_routing": "phase-swap",
+          "horizon_aux": false
+        },
+        "parameters": 965013,
+        "torch": "2.15.0+cpu"
+      },
+      "checkpoint_sha256": "fdf9ff93f5109574419aad7cab5fe924a26b4079bdf42b197b60d8cca92117cf"
+    }
+  },
+  "paired_swap_vs_control": {
+    "wins": {
+      "delta": -0.005208333333333333,
+      "ci95": [
+        -0.015625,
+        0.0
+      ],
+      "bootstrap_replicates_defined": 10000,
+      "candidate_only": 0,
+      "reference_only": 1
+    },
+    "blinds": {
+      "delta": -0.796875,
+      "ci95": [
+        -1.5157552083333332,
+        -0.09895833333333333
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "bosses": {
+      "delta": -0.2708333333333333,
+      "ci95": [
+        -0.5104166666666666,
+        -0.036458333333333336
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "truncations": {
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "games_with_repeat": {
+      "delta": -0.07291666666666667,
+      "ci95": [
+        -0.16145833333333334,
+        0.015625
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "purchases": {
+      "delta": -1.734375,
+      "ci95": [
+        -3.1927083333333335,
+        -0.3802083333333333
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "joker_replacements": {
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "games_with_joker_replacement": {
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "ante_1_reach": {
+      "delta": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "ante_2_reach": {
+      "delta": -0.026041666666666668,
+      "ci95": [
+        -0.08333333333333333,
+        0.03125
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "ante_3_reach": {
+      "delta": -0.06770833333333333,
+      "ci95": [
+        -0.13020833333333334,
+        -0.005208333333333333
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "ante_4_reach": {
+      "delta": -0.041666666666666664,
+      "ci95": [
+        -0.11979166666666667,
+        0.036458333333333336
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "ante_5_reach": {
+      "delta": -0.041666666666666664,
+      "ci95": [
+        -0.11979166666666667,
+        0.03125
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "ante_6_reach": {
+      "delta": -0.057291666666666664,
+      "ci95": [
+        -0.09908854166666654,
+        -0.015625
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "ante_7_reach": {
+      "delta": -0.005208333333333333,
+      "ci95": [
+        -0.041666666666666664,
+        0.03125
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "ante_8_reach": {
+      "delta": 0.0,
+      "ci95": [
+        -0.015625,
+        0.015625
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "ante_1_clear": {
+      "delta": -0.02604166666666663,
+      "ci95": [
+        -0.08333333333333326,
+        0.03125
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "ante_2_clear": {
+      "delta": -0.0483574780657009,
+      "ci95": [
+        -0.09664896521732308,
+        -0.0019607843137254832
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "ante_3_clear": {
+      "delta": 0.0157834101382488,
+      "ci95": [
+        -0.05978278886376134,
+        0.0892844096237221
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "ante_4_clear": {
+      "delta": -0.028463108778069457,
+      "ci95": [
+        -0.13636813728277142,
+        0.07811826210747458
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "ante_5_clear": {
+      "delta": -0.1240786240786241,
+      "ci95": [
+        -0.2338366493058555,
+        -0.012473015692193789
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "ante_6_clear": {
+      "delta": 0.18717948717948718,
+      "ci95": [
+        -0.1541357098279295,
+        0.5278514588859416
+      ],
+      "bootstrap_replicates_defined": 10000
+    },
+    "ante_7_clear": {
+      "delta": 0.02777777777777779,
+      "ci95": [
+        -0.3333333333333333,
+        0.41666666666666663
+      ],
+      "bootstrap_replicates_defined": 9996
+    },
+    "ante_8_clear": {
+      "delta": -0.5,
+      "ci95": [
+        -1.0,
+        0.0
+      ],
+      "bootstrap_replicates_defined": 7828
+    }
+  }
+}

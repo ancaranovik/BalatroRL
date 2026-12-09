@@ -1,0 +1,132 @@
+{
+  "protocol_sha256": "e30f75f316fe027f5224549d36d19d98b6205b6911c75884b16f2a478bca8458",
+  "smoke": false,
+  "coverage": {
+    "reference_train": 121,
+    "diverse_train": 420,
+    "development": 30,
+    "eligible_screened": 383,
+    "validation_games": 512,
+    "validation_shops": 263,
+    "validation_eligible": 206,
+    "distinct_sampled_worlds": 20992,
+    "screen_snapshot_exclusions": 1,
+    "validation_snapshot_exclusions": 2,
+    "new_training_truncations": 0,
+    "validation_sampled_truncations": 0,
+    "validation_natural_truncations": 0
+  },
+  "frozen": {
+    "models_sha256": "b97df630452cc237f2dfe112a5f16745aedcca832fb562be014b937745842ab1",
+    "development": {
+      "reference": {
+        "epoch": 1,
+        "delta_mse": 0.04744267463684082,
+        "zero_delta_mse": 0.03418782725930214
+      },
+      "diverse": {
+        "epoch": 20,
+        "delta_mse": 0.03645068779587746,
+        "zero_delta_mse": 0.03418782725930214
+      }
+    }
+  },
+  "summary": {
+    "mse": {
+      "zero": 0.07743050288228155,
+      "reference": 0.08018612832466786,
+      "diverse": 0.06528010657773331
+    },
+    "paired_mse": {
+      "zero": {
+        "delta": -0.012150396304548243,
+        "ci95": [
+          -0.022900284150723607,
+          -0.0022512884601753897
+        ],
+        "shops_improved": 86,
+        "shops_harmed": 120
+      },
+      "reference": {
+        "delta": -0.014906021746934553,
+        "ci95": [
+          -0.025752288926920695,
+          -0.0051942325427433425
+        ],
+        "shops_improved": 126,
+        "shops_harmed": 80
+      }
+    },
+    "baseline_reach": {
+      "sampled": 0.35224514563106796,
+      "natural": 0.35436893203883496
+    },
+    "against_baseline": {
+      "reference": {
+        "swaps": 119,
+        "mean_selected_prediction": 0.1858571288215012,
+        "sampled": {
+          "delta": -0.014108009708737865,
+          "ci95": [
+            -0.037924757281553395,
+            0.008954035194174701
+          ],
+          "shops_improved": 40,
+          "shops_harmed": 53
+        },
+        "natural": {
+          "delta": -0.019417475728155338,
+          "ci95": [
+            -0.06796116504854369,
+            0.02912621359223301
+          ],
+          "shops_improved": 11,
+          "shops_harmed": 15
+        }
+      },
+      "diverse": {
+        "swaps": 82,
+        "mean_selected_prediction": 0.16417132645118526,
+        "sampled": {
+          "delta": 0.000758495145631068,
+          "ci95": [
+            -0.02017597087378641,
+            0.022451456310679612
+          ],
+          "shops_improved": 28,
+          "shops_harmed": 34
+        },
+        "natural": {
+          "delta": -0.04854368932038835,
+          "ci95": [
+            -0.09223300970873786,
+            -0.0048543689320388345
+          ],
+          "shops_improved": 6,
+          "shops_harmed": 16
+        }
+      }
+    },
+    "diverse_minus_reference": {
+      "sampled": {
+        "delta": 0.014866504854368932,
+        "ci95": [
+          -0.00667854975728155,
+          0.037924757281553395
+        ],
+        "shops_improved": 52,
+        "shops_harmed": 39
+      },
+      "natural": {
+        "delta": -0.02912621359223301,
+        "ci95": [
+          -0.07766990291262135,
+          0.019417475728155338
+        ],
+        "shops_improved": 10,
+        "shops_harmed": 16
+      }
+    }
+  },
+  "elapsed_seconds": 13216.22245099995
+}

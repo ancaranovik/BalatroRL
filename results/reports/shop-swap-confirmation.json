@@ -1,0 +1,86 @@
+{
+  "summary": {
+    "early": {
+      "roots": 48,
+      "trials": 159,
+      "hold_truncations": 0,
+      "swap_truncations": 0,
+      "horizons": {
+        "h1": {
+          "hold_rate": 0.9583333333333334,
+          "mean_pair_rate": 0.9635416666666666,
+          "mean_pair_minus_hold": 0.005208333333333333,
+          "ci95": [
+            -0.020833333333333332,
+            0.046875
+          ],
+          "roots_any_rescue": 1,
+          "roots_any_harm": 2
+        },
+        "h3": {
+          "hold_rate": 0.8333333333333334,
+          "mean_pair_rate": 0.7795138888888888,
+          "mean_pair_minus_hold": -0.05381944444444445,
+          "ci95": [
+            -0.15798611111111113,
+            0.052083333333333336
+          ],
+          "roots_any_rescue": 5,
+          "roots_any_harm": 12
+        },
+        "h6": {
+          "hold_rate": 0.5,
+          "mean_pair_rate": 0.49826388888888884,
+          "mean_pair_minus_hold": -0.0017361111111111143,
+          "ci95": [
+            -0.11631944444444446,
+            0.12152777777777778
+          ],
+          "roots_any_rescue": 10,
+          "roots_any_harm": 13
+        }
+      }
+    },
+    "late": {
+      "roots": 36,
+      "trials": 137,
+      "hold_truncations": 0,
+      "swap_truncations": 0,
+      "horizons": {
+        "h1": {
+          "hold_rate": 0.8611111111111112,
+          "mean_pair_rate": 0.7986111111111112,
+          "mean_pair_minus_hold": -0.0625,
+          "ci95": [
+            -0.13194444444444445,
+            0.0
+          ],
+          "roots_any_rescue": 4,
+          "roots_any_harm": 11
+        },
+        "h3": {
+          "hold_rate": 0.4166666666666667,
+          "mean_pair_rate": 0.3703703703703704,
+          "mean_pair_minus_hold": -0.0462962962962963,
+          "ci95": [
+            -0.1527777777777778,
+            0.0625
+          ],
+          "roots_any_rescue": 6,
+          "roots_any_harm": 10
+        },
+        "h6": {
+          "hold_rate": 0.19444444444444445,
+          "mean_pair_rate": 0.13194444444444445,
+          "mean_pair_minus_hold": -0.0625,
+          "ci95": [
+            -0.1527777777777778,
+            0.013888888888888888
+          ],
+          "roots_any_rescue": 1,
+          "roots_any_harm": 4
+        }
+      }
+    }
+  }
+}

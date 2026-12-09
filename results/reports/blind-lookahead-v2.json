@@ -1,0 +1,167 @@
+{
+  "protocol_sha256": "2df2b1bbeaba6ba82918ff41874f68ea25ca8a41b96ff231ada2ac63664d358d",
+  "session_seconds": 13236.434642099892,
+  "preflight": null,
+  "games": 640,
+  "natural_games_reaching": {
+    "4": 477,
+    "5": 297,
+    "6": 102
+  },
+  "ante_4": {
+    "games": 477,
+    "blinds": 1402,
+    "ppo_cleared": 1219,
+    "lookahead_cleared": 1314,
+    "ppo_pass": 0.869472182596291,
+    "lookahead_pass": 0.9372325249643366,
+    "difference": 0.06776034236804565,
+    "ci95": [
+      0.05341785290628707,
+      0.0824964131994261
+    ],
+    "saves": 109,
+    "harms": 14,
+    "ppo_truncated": 0,
+    "lookahead_truncated": 0
+  },
+  "ante_4_Small": {
+    "games": 477,
+    "blinds": 498,
+    "ppo_cleared": 476,
+    "lookahead_cleared": 491,
+    "ppo_pass": 0.9558232931726908,
+    "lookahead_pass": 0.9859437751004017,
+    "difference": 0.030120481927710843,
+    "ci95": [
+      0.012096774193548387,
+      0.04838709677419355
+    ],
+    "saves": 18,
+    "harms": 3,
+    "ppo_truncated": 0,
+    "lookahead_truncated": 0
+  },
+  "ante_4_Big": {
+    "games": 455,
+    "blinds": 475,
+    "ppo_cleared": 433,
+    "lookahead_cleared": 458,
+    "ppo_pass": 0.911578947368421,
+    "lookahead_pass": 0.9642105263157895,
+    "difference": 0.05263157894736842,
+    "ci95": [
+      0.0288659793814433,
+      0.07740585774058577
+    ],
+    "saves": 31,
+    "harms": 6,
+    "ppo_truncated": 0,
+    "lookahead_truncated": 0
+  },
+  "ante_4_Boss": {
+    "games": 413,
+    "blinds": 429,
+    "ppo_cleared": 310,
+    "lookahead_cleared": 365,
+    "ppo_pass": 0.7226107226107226,
+    "lookahead_pass": 0.8508158508158508,
+    "difference": 0.1282051282051282,
+    "ci95": [
+      0.09433745391455217,
+      0.16355140186915887
+    ],
+    "saves": 60,
+    "harms": 5,
+    "ppo_truncated": 0,
+    "lookahead_truncated": 0
+  },
+  "ante_5": {
+    "games": 295,
+    "blinds": 771,
+    "ppo_cleared": 579,
+    "lookahead_cleared": 655,
+    "ppo_pass": 0.7509727626459144,
+    "lookahead_pass": 0.8495460440985733,
+    "difference": 0.09857328145265888,
+    "ci95": [
+      0.0745881527076786,
+      0.12369791666666667
+    ],
+    "saves": 88,
+    "harms": 12,
+    "ppo_truncated": 0,
+    "lookahead_truncated": 0
+  },
+  "ante_5_Small": {
+    "games": 295,
+    "blinds": 297,
+    "ppo_cleared": 267,
+    "lookahead_cleared": 288,
+    "ppo_pass": 0.898989898989899,
+    "lookahead_pass": 0.9696969696969697,
+    "difference": 0.0707070707070707,
+    "ci95": [
+      0.03728813559322034,
+      0.10472972972972973
+    ],
+    "saves": 24,
+    "harms": 3,
+    "ppo_truncated": 0,
+    "lookahead_truncated": 0
+  },
+  "ante_5_Big": {
+    "games": 264,
+    "blinds": 264,
+    "ppo_cleared": 210,
+    "lookahead_cleared": 240,
+    "ppo_pass": 0.7954545454545454,
+    "lookahead_pass": 0.9090909090909091,
+    "difference": 0.11363636363636363,
+    "ci95": [
+      0.06818181818181818,
+      0.1590909090909091
+    ],
+    "saves": 35,
+    "harms": 5,
+    "ppo_truncated": 0,
+    "lookahead_truncated": 0
+  },
+  "ante_5_Boss": {
+    "games": 210,
+    "blinds": 210,
+    "ppo_cleared": 102,
+    "lookahead_cleared": 127,
+    "ppo_pass": 0.4857142857142857,
+    "lookahead_pass": 0.6047619047619047,
+    "difference": 0.11904761904761904,
+    "ci95": [
+      0.06666666666666667,
+      0.17142857142857143
+    ],
+    "saves": 29,
+    "harms": 4,
+    "ppo_truncated": 0,
+    "lookahead_truncated": 0
+  },
+  "coverage": {
+    "choice_decisions": 13562,
+    "candidates": 104139,
+    "searched": 12169,
+    "deviations": 2739,
+    "fallback_by_reason": {
+      "ambiguous_face_down_hand": 279,
+      "ambiguous_face_down_discard": 306,
+      "public_snapshot_mismatch:deck": 55,
+      "pillar_hidden_play_history": 218,
+      "public_snapshot_mismatch:current_round": 364,
+      "public_snapshot_mismatch:current_round,deck": 4,
+      "snapshot_cannot_represent_shaking": 63
+    },
+    "searched_fraction": 0.897286535909158,
+    "fallback_fraction": 0.0950449786167232,
+    "mean_candidates": 7.67873469989677
+  },
+  "root_seconds_mean": 47.403476618224985,
+  "verdict": "inconclusive"
+}

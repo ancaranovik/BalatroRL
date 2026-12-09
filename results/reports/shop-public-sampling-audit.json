@@ -1,0 +1,9 @@
+{
+  "source_sha256": "7914297ea859444284b28b8bcf2477d74087509914de35534d7efffae1412248",
+  "swap_policy_sha256": "fdf9ff93f5109574419aad7cab5fe924a26b4079bdf42b197b60d8cca92117cf",
+  "sampler_sha256": "08eab6bc3f29231ec0df69fbf05f2845ceccdb2d6148c25c34480bc0f1694dd6",
+  "verifier_sha256": "c0f61bda5e64b08d74e2fd63aedf6d95f31bd1eb944defe10e4c3d8301e00a0b",
+  "worlds_per_shop": 8,
+  "shops_checked": 33,
+  "noop_steps_checked": 518
+}

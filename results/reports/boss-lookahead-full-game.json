@@ -1,0 +1,110 @@
+{
+  "protocol_sha256": "7aac72ad316279c46e983b364e4ea7b0b8632d11e57648369bcf66c17800da06",
+  "session_seconds": 42482.618146199995,
+  "paired_games": 12288,
+  "wins": {
+    "control_count": 23,
+    "lookahead_count": 22,
+    "control_rate": 0.0018717447916666667,
+    "lookahead_rate": 0.0017903645833333333,
+    "difference": -8.138020833333333e-05,
+    "both": 17,
+    "ci95_paired_bootstrap": [
+      -0.0006510416666666666,
+      0.0004069010416666667
+    ],
+    "lookahead_only": 5,
+    "control_only": 6,
+    "exact_p_two_sided": 1.0,
+    "control_wilson95": [
+      0.001247612947640784,
+      0.00280722773572384
+    ],
+    "lookahead_wilson95": [
+      0.001182673397225047,
+      0.002709457735524214
+    ]
+  },
+  "reach": {
+    "4": {
+      "control_count": 8968,
+      "lookahead_count": 8968,
+      "control_rate": 0.7298177083333334,
+      "lookahead_rate": 0.7298177083333334,
+      "difference": 0.0,
+      "both": 8968,
+      "ci95_paired_bootstrap": [
+        0.0,
+        0.0
+      ],
+      "lookahead_only": 0,
+      "control_only": 0,
+      "exact_p_two_sided": 1.0
+    },
+    "5": {
+      "control_count": 5920,
+      "lookahead_count": 6821,
+      "control_rate": 0.4817708333333333,
+      "lookahead_rate": 0.5550944010416666,
+      "difference": 0.07332356770833333,
+      "both": 5790,
+      "ci95_paired_bootstrap": [
+        0.06803385416666667,
+        0.07869466145833333
+      ],
+      "lookahead_only": 1031,
+      "control_only": 130,
+      "exact_p_two_sided": 1.6631469865942992e-174
+    },
+    "6": {
+      "control_count": 2076,
+      "lookahead_count": 2878,
+      "control_rate": 0.1689453125,
+      "lookahead_rate": 0.23421223958333334,
+      "difference": 0.06526692708333333,
+      "both": 1924,
+      "ci95_paired_bootstrap": [
+        0.06005859375,
+        0.07039388020833333
+      ],
+      "lookahead_only": 954,
+      "control_only": 152,
+      "exact_p_two_sided": 1.7485113853936293e-142
+    },
+    "7": {
+      "control_count": 555,
+      "lookahead_count": 645,
+      "control_rate": 0.045166015625,
+      "lookahead_rate": 0.052490234375,
+      "difference": 0.00732421875,
+      "both": 505,
+      "ci95_paired_bootstrap": [
+        0.005126953125,
+        0.009602864583333334
+      ],
+      "lookahead_only": 140,
+      "control_only": 50,
+      "exact_p_two_sided": 4.633087054845963e-11
+    },
+    "8": {
+      "control_count": 136,
+      "lookahead_count": 145,
+      "control_rate": 0.011067708333333334,
+      "lookahead_rate": 0.011800130208333334,
+      "difference": 0.000732421875,
+      "both": 124,
+      "ci95_paired_bootstrap": [
+        -0.00016276041666666666,
+        0.0016276041666666667
+      ],
+      "lookahead_only": 21,
+      "control_only": 12,
+      "exact_p_two_sided": 0.16275565745308995
+    }
+  },
+  "truncated": {
+    "control": 0,
+    "lookahead": 0
+  },
+  "verdict": "win_effect_inconclusive"
+}

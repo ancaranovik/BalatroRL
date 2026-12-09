@@ -1,0 +1,165 @@
+{
+  "source_report_sha256": "71f9da67d80c3b731ac48a4e079fa69978ecc504c8ae7a3b896a6897cf8ddc9c",
+  "audit_sha256": "e29f54591151ef4c156effdefaa15f568807aba063043b8f6cfc9437d108105d",
+  "seeds": 140,
+  "summary": {
+    "control": {
+      "all": {
+        "replays": 64,
+        "wins": 25,
+        "losses": 39,
+        "failed_blind_slot": {
+          "Boss": 35,
+          "Big": 3,
+          "Small": 1
+        },
+        "failed_blind_key": {
+          "bl_final_vessel": 14,
+          "bl_final_acorn": 6,
+          "bl_big": 3,
+          "bl_final_leaf": 4,
+          "bl_final_bell": 2,
+          "bl_final_heart": 9,
+          "bl_small": 1
+        },
+        "median_fraction_of_blind_target_in_loss": 0.58048,
+        "last_play_preview": {
+          "matched": 33,
+          "hidden_card": 6
+        },
+        "could_clear_with_another_last_hand": 0,
+        "median_cash_on_entering_ante8": 6.0
+      },
+      "both": {
+        "replays": 40,
+        "wins": 19,
+        "losses": 21,
+        "failed_blind_slot": {
+          "Boss": 20,
+          "Big": 1
+        },
+        "failed_blind_key": {
+          "bl_final_vessel": 8,
+          "bl_final_acorn": 3,
+          "bl_final_leaf": 3,
+          "bl_big": 1,
+          "bl_final_heart": 5,
+          "bl_final_bell": 1
+        },
+        "median_fraction_of_blind_target_in_loss": 0.58048,
+        "last_play_preview": {
+          "matched": 18,
+          "hidden_card": 3
+        },
+        "could_clear_with_another_last_hand": 0,
+        "median_cash_on_entering_ante8": 7.0
+      },
+      "control_only": {
+        "replays": 24,
+        "wins": 6,
+        "losses": 18,
+        "failed_blind_slot": {
+          "Boss": 15,
+          "Big": 2,
+          "Small": 1
+        },
+        "failed_blind_key": {
+          "bl_final_vessel": 6,
+          "bl_big": 2,
+          "bl_final_acorn": 3,
+          "bl_final_bell": 1,
+          "bl_final_heart": 4,
+          "bl_small": 1,
+          "bl_final_leaf": 1
+        },
+        "median_fraction_of_blind_target_in_loss": 0.563125,
+        "last_play_preview": {
+          "matched": 15,
+          "hidden_card": 3
+        },
+        "could_clear_with_another_last_hand": 0,
+        "median_cash_on_entering_ante8": 3.5
+      }
+    },
+    "critic": {
+      "all": {
+        "replays": 116,
+        "wins": 31,
+        "losses": 85,
+        "failed_blind_slot": {
+          "Boss": 64,
+          "Big": 18,
+          "Small": 3
+        },
+        "failed_blind_key": {
+          "bl_final_acorn": 12,
+          "bl_final_vessel": 16,
+          "bl_big": 18,
+          "bl_final_bell": 7,
+          "bl_final_leaf": 14,
+          "bl_final_heart": 15,
+          "bl_small": 3
+        },
+        "median_fraction_of_blind_target_in_loss": 0.74421,
+        "last_play_preview": {
+          "hidden_card": 12,
+          "matched": 73
+        },
+        "could_clear_with_another_last_hand": 0,
+        "median_cash_on_entering_ante8": 3.5
+      },
+      "both": {
+        "replays": 40,
+        "wins": 18,
+        "losses": 22,
+        "failed_blind_slot": {
+          "Boss": 19,
+          "Big": 2,
+          "Small": 1
+        },
+        "failed_blind_key": {
+          "bl_final_vessel": 8,
+          "bl_final_acorn": 3,
+          "bl_final_heart": 5,
+          "bl_final_leaf": 2,
+          "bl_big": 2,
+          "bl_small": 1,
+          "bl_final_bell": 1
+        },
+        "median_fraction_of_blind_target_in_loss": 0.62948,
+        "last_play_preview": {
+          "matched": 19,
+          "hidden_card": 3
+        },
+        "could_clear_with_another_last_hand": 0,
+        "median_cash_on_entering_ante8": 6.5
+      },
+      "critic_only": {
+        "replays": 76,
+        "wins": 13,
+        "losses": 63,
+        "failed_blind_slot": {
+          "Boss": 45,
+          "Big": 16,
+          "Small": 2
+        },
+        "failed_blind_key": {
+          "bl_final_acorn": 9,
+          "bl_final_vessel": 8,
+          "bl_big": 16,
+          "bl_final_bell": 6,
+          "bl_final_leaf": 12,
+          "bl_small": 2,
+          "bl_final_heart": 10
+        },
+        "median_fraction_of_blind_target_in_loss": 0.75851,
+        "last_play_preview": {
+          "hidden_card": 9,
+          "matched": 54
+        },
+        "could_clear_with_another_last_hand": 0,
+        "median_cash_on_entering_ante8": 2.5
+      }
+    }
+  }
+}

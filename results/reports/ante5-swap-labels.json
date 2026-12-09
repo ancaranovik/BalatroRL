@@ -1,0 +1,100 @@
+{
+  "protocol_sha256": "2685bf39c302fd7fefcddf69872da7b6b44e403c7b199edbf318223adbaf0205",
+  "smoke": false,
+  "coverage": {
+    "train_shops": 121,
+    "development_shops": 30,
+    "validation_games": 256,
+    "validation_shops": 104,
+    "validation_eligible": 89,
+    "unique_sampled_worlds": 7680,
+    "new_fitting_truncations": 0,
+    "validation_sampled_truncations": 0,
+    "validation_natural_truncations": 0
+  },
+  "frozen": {
+    "models_sha256": "4c4f07b8fa2d7c20e60e56563e0ea336c3e1b380c43dd47590037f7bf0ad569d",
+    "development": {
+      "eight": {
+        "epoch": 1,
+        "delta_mse": 0.05454838275909424,
+        "zero_delta_mse": 0.03815104067325592
+      },
+      "expanded": {
+        "epoch": 1,
+        "delta_mse": 0.04744267463684082,
+        "zero_delta_mse": 0.03418782725930214
+      }
+    }
+  },
+  "summary": {
+    "mse": {
+      "eight": 0.08045479759035286,
+      "expanded": 0.08066894255838898,
+      "zero": 0.07248507724719101
+    },
+    "paired_mse": {
+      "expanded_minus_eight": {
+        "delta": 0.00021414496803612908,
+        "ci95": [
+          -0.003972354205721844,
+          0.004691187840504467
+        ]
+      },
+      "expanded_minus_zero": {
+        "delta": 0.008183865311197977,
+        "ci95": [
+          -0.003743774058929012,
+          0.02028143665740627
+        ]
+      }
+    },
+    "selection": {
+      "eight": {
+        "swaps": 57,
+        "mean_selected_prediction": 0.17216119085226142,
+        "sampled": {
+          "delta": -0.023525280898876403,
+          "ci95": [
+            -0.05688202247191011,
+            0.010533707865168539
+          ],
+          "shops_improved": 16,
+          "shops_harmed": 26
+        },
+        "natural": {
+          "delta": -0.011235955056179775,
+          "ci95": [
+            -0.0898876404494382,
+            0.056179775280898875
+          ],
+          "shops_improved": 5,
+          "shops_harmed": 6
+        }
+      },
+      "expanded": {
+        "swaps": 55,
+        "mean_selected_prediction": 0.17156848352063786,
+        "sampled": {
+          "delta": -0.023525280898876403,
+          "ci95": [
+            -0.05583742977528089,
+            0.009480337078651686
+          ],
+          "shops_improved": 16,
+          "shops_harmed": 25
+        },
+        "natural": {
+          "delta": -0.02247191011235955,
+          "ci95": [
+            -0.0898876404494382,
+            0.0449438202247191
+          ],
+          "shops_improved": 4,
+          "shops_harmed": 6
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 6369.703012400016
+}

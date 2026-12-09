@@ -1,0 +1,458 @@
+{
+  "protocol_sha256": "fa429d629e6adc704da509e624ae4e16e000e9995be7a91ee15e810306470b5a",
+  "smoke": false,
+  "summary": {
+    "games": 256,
+    "shops": {
+      "3": {
+        "entry_shops": 212,
+        "exact_snapshot_shops": 212,
+        "snapshot_exclusions": 0,
+        "with_alternatives": 211,
+        "results": {
+          "selected_action_types": {
+            "OpenBooster": 38,
+            "swap": 57,
+            "standard": 101,
+            "BuyCard": 8,
+            "RedeemVoucher": 8
+          },
+          "confirmation": {
+            "reached_ante5": {
+              "denominator": 3392,
+              "counts": {
+                "standard": 1860,
+                "selected": 1894
+              },
+              "rates": {
+                "standard": 0.5483490566037735,
+                "selected": 0.558372641509434
+              },
+              "delta": 0.010023584905660377,
+              "ci95": [
+                -0.004127358490566038,
+                0.025058962264150945
+              ],
+              "shops_improved": 46,
+              "shops_harmed": 36
+            },
+            "reached_ante6": {
+              "denominator": 3392,
+              "counts": {
+                "standard": 615,
+                "selected": 670
+              },
+              "rates": {
+                "standard": 0.18130896226415094,
+                "selected": 0.19752358490566038
+              },
+              "delta": 0.016214622641509434,
+              "ci95": [
+                0.0047169811320754715,
+                0.028596698113207548
+              ],
+              "shops_improved": 48,
+              "shops_harmed": 29
+            },
+            "truncated": {
+              "denominator": 3392,
+              "counts": {
+                "standard": 0,
+                "selected": 0
+              },
+              "rates": {
+                "standard": 0.0,
+                "selected": 0.0
+              },
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "shops_improved": 0,
+              "shops_harmed": 0
+            }
+          },
+          "natural": {
+            "reached_ante5": {
+              "denominator": 212,
+              "counts": {
+                "standard": 107,
+                "selected": 116
+              },
+              "rates": {
+                "standard": 0.5047169811320755,
+                "selected": 0.5471698113207547
+              },
+              "delta": 0.04245283018867924,
+              "ci95": [
+                -0.014150943396226415,
+                0.09433962264150944
+              ],
+              "shops_improved": 21,
+              "shops_harmed": 12
+            },
+            "reached_ante6": {
+              "denominator": 212,
+              "counts": {
+                "standard": 25,
+                "selected": 34
+              },
+              "rates": {
+                "standard": 0.1179245283018868,
+                "selected": 0.16037735849056603
+              },
+              "delta": 0.04245283018867924,
+              "ci95": [
+                0.0,
+                0.08490566037735849
+              ],
+              "shops_improved": 15,
+              "shops_harmed": 6
+            },
+            "truncated": {
+              "denominator": 212,
+              "counts": {
+                "standard": 0,
+                "selected": 0
+              },
+              "rates": {
+                "standard": 0.0,
+                "selected": 0.0
+              },
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "shops_improved": 0,
+              "shops_harmed": 0
+            }
+          }
+        }
+      },
+      "4": {
+        "entry_shops": 175,
+        "exact_snapshot_shops": 175,
+        "snapshot_exclusions": 0,
+        "with_alternatives": 174,
+        "results": {
+          "selected_action_types": {
+            "standard": 92,
+            "swap": 63,
+            "OpenBooster": 18,
+            "RedeemVoucher": 2
+          },
+          "confirmation": {
+            "reached_ante5": {
+              "denominator": 2800,
+              "counts": {
+                "standard": 1622,
+                "selected": 1690
+              },
+              "rates": {
+                "standard": 0.5792857142857143,
+                "selected": 0.6035714285714285
+              },
+              "delta": 0.024285714285714285,
+              "ci95": [
+                0.005,
+                0.04428571428571428
+              ],
+              "shops_improved": 43,
+              "shops_harmed": 23
+            },
+            "reached_ante6": {
+              "denominator": 2800,
+              "counts": {
+                "standard": 514,
+                "selected": 572
+              },
+              "rates": {
+                "standard": 0.18357142857142858,
+                "selected": 0.2042857142857143
+              },
+              "delta": 0.020714285714285713,
+              "ci95": [
+                0.007142857142857143,
+                0.03535714285714286
+              ],
+              "shops_improved": 43,
+              "shops_harmed": 18
+            },
+            "truncated": {
+              "denominator": 2800,
+              "counts": {
+                "standard": 0,
+                "selected": 0
+              },
+              "rates": {
+                "standard": 0.0,
+                "selected": 0.0
+              },
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "shops_improved": 0,
+              "shops_harmed": 0
+            }
+          },
+          "natural": {
+            "reached_ante5": {
+              "denominator": 175,
+              "counts": {
+                "standard": 107,
+                "selected": 110
+              },
+              "rates": {
+                "standard": 0.6114285714285714,
+                "selected": 0.6285714285714286
+              },
+              "delta": 0.017142857142857144,
+              "ci95": [
+                -0.02857142857142857,
+                0.06285714285714286
+              ],
+              "shops_improved": 10,
+              "shops_harmed": 7
+            },
+            "reached_ante6": {
+              "denominator": 175,
+              "counts": {
+                "standard": 25,
+                "selected": 27
+              },
+              "rates": {
+                "standard": 0.14285714285714285,
+                "selected": 0.15428571428571428
+              },
+              "delta": 0.011428571428571429,
+              "ci95": [
+                -0.02857142857142857,
+                0.05714285714285714
+              ],
+              "shops_improved": 8,
+              "shops_harmed": 6
+            },
+            "truncated": {
+              "denominator": 175,
+              "counts": {
+                "standard": 0,
+                "selected": 0
+              },
+              "rates": {
+                "standard": 0.0,
+                "selected": 0.0
+              },
+              "delta": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "shops_improved": 0,
+              "shops_harmed": 0
+            }
+          }
+        }
+      }
+    },
+    "unique_worlds": 9288,
+    "natural_all_seeds": {
+      "reached_ante5": {
+        "counts": {
+          "standard": 107,
+          "shop_ante3": 116,
+          "shop_ante4": 110
+        },
+        "paired": {
+          "shop_ante3_minus_standard": {
+            "delta": 0.03515625,
+            "ci95": [
+              -0.0078125,
+              0.078125
+            ],
+            "games_improved": 21,
+            "games_harmed": 12
+          },
+          "shop_ante4_minus_standard": {
+            "delta": 0.01171875,
+            "ci95": [
+              -0.01953125,
+              0.04296875
+            ],
+            "games_improved": 10,
+            "games_harmed": 7
+          },
+          "shop_ante3_minus_shop_ante4": {
+            "delta": 0.0234375,
+            "ci95": [
+              -0.01953125,
+              0.06640625
+            ],
+            "games_improved": 19,
+            "games_harmed": 13
+          }
+        }
+      },
+      "reached_ante6": {
+        "counts": {
+          "standard": 25,
+          "shop_ante3": 34,
+          "shop_ante4": 27
+        },
+        "paired": {
+          "shop_ante3_minus_standard": {
+            "delta": 0.03515625,
+            "ci95": [
+              0.0,
+              0.0703125
+            ],
+            "games_improved": 15,
+            "games_harmed": 6
+          },
+          "shop_ante4_minus_standard": {
+            "delta": 0.0078125,
+            "ci95": [
+              -0.01953125,
+              0.03515625
+            ],
+            "games_improved": 8,
+            "games_harmed": 6
+          },
+          "shop_ante3_minus_shop_ante4": {
+            "delta": 0.02734375,
+            "ci95": [
+              -0.01171875,
+              0.0703125
+            ],
+            "games_improved": 19,
+            "games_harmed": 12
+          }
+        }
+      },
+      "truncated": {
+        "counts": {
+          "standard": 0,
+          "shop_ante3": 0,
+          "shop_ante4": 0
+        },
+        "paired": {
+          "shop_ante3_minus_standard": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "games_improved": 0,
+            "games_harmed": 0
+          },
+          "shop_ante4_minus_standard": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "games_improved": 0,
+            "games_harmed": 0
+          },
+          "shop_ante3_minus_shop_ante4": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "games_improved": 0,
+            "games_harmed": 0
+          }
+        }
+      }
+    },
+    "baseline_score_diagnosis": {
+      "stopped_in_ante5": {
+        "games": 82,
+        "first_hand_by_blind": {
+          "3_Big": {
+            "count": 82,
+            "median_fraction_of_target": 1.1126666666666667
+          },
+          "3_Boss": {
+            "count": 82,
+            "median_fraction_of_target": 0.98
+          },
+          "3_Small": {
+            "count": 82,
+            "median_fraction_of_target": 1.6644999999999999
+          },
+          "4_Big": {
+            "count": 82,
+            "median_fraction_of_target": 0.5892666666666666
+          },
+          "4_Boss": {
+            "count": 82,
+            "median_fraction_of_target": 0.47675
+          },
+          "4_Small": {
+            "count": 82,
+            "median_fraction_of_target": 0.952
+          },
+          "5_Big": {
+            "count": 68,
+            "median_fraction_of_target": 0.3507575757575757
+          },
+          "5_Boss": {
+            "count": 47,
+            "median_fraction_of_target": 0.2802272727272727
+          },
+          "5_Small": {
+            "count": 82,
+            "median_fraction_of_target": 0.43227272727272725
+          }
+        }
+      },
+      "reached_ante6": {
+        "games": 25,
+        "first_hand_by_blind": {
+          "3_Big": {
+            "count": 25,
+            "median_fraction_of_target": 1.776
+          },
+          "3_Boss": {
+            "count": 25,
+            "median_fraction_of_target": 1.199
+          },
+          "3_Small": {
+            "count": 25,
+            "median_fraction_of_target": 2.401
+          },
+          "4_Big": {
+            "count": 25,
+            "median_fraction_of_target": 1.0246666666666666
+          },
+          "4_Boss": {
+            "count": 25,
+            "median_fraction_of_target": 0.675
+          },
+          "4_Small": {
+            "count": 25,
+            "median_fraction_of_target": 1.1044
+          },
+          "5_Big": {
+            "count": 25,
+            "median_fraction_of_target": 0.5003636363636363
+          },
+          "5_Boss": {
+            "count": 25,
+            "median_fraction_of_target": 0.40863636363636363
+          },
+          "5_Small": {
+            "count": 25,
+            "median_fraction_of_target": 0.6465454545454545
+          }
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 15434.122612500098
+}
